@@ -8,4 +8,6 @@ Je donnerai les TPs pour ce cours d'info en BAC1
 
 [[TP6]] — fonctions, procédures et invariants
 
+[[TP9]] — structures et pointeurs
+
 Les slides utilisées aux cours théorique sont dispo [[info-slides-2026.pdf|içi]]

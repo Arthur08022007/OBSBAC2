@@ -1,0 +1,91 @@
+# =====================================================================================================
+#  Challenge "Jean D'Alembert" - PHYS2022 - 2026-2027 - Fichier de données brutes
+# =====================================================================================================
+#
+# Remarque :
+# ----------
+#    Ce fichier sera lu automatiquement à l'aide d'un programme python.
+#    Il est donc IMPÉRATIF de suivre consciencieusement les instructions en le complétant.
+#    Un fichier qui ne peut pas être lu par le programme ne sera pas évalué.
+#    Toute ligne commençant par le caractère '#' est un commentaire : elle est ignorée par le programme.
+#    Vous pouvez donc laisser ces instructions dans votre fichier.
+#
+#
+# Instructions générales :
+# ------------------------
+#    NOM DU FICHIER : 'CHA' (pour 'challenge') suivi de 'JD' (pour 'Jean D'Alembert'), puis votre numéro
+#    de groupe en DEUX chiffres (les groupes 1 à 9 ajoutent un 0 devant leur numéro), puis l'extension '.txt'.
+#    Ainsi, le groupe 1 doit rendre un fichier nommé 'CHAJD01.txt'.
+#
+#    SÉPARATEUR : les colonnes sont séparées par le caractère ';' (point-virgule).
+#    DÉCIMALES  : la partie entière et les décimales sont séparées par un POINT (et non une virgule).
+#                 La notation scientifique est acceptée : 5.08e-4 signifie 5.08 x 10^(-4).
+#    UNITÉS     : toutes les valeurs sont exprimées dans les unités du système international
+#                 (kg, Hz, m, kg/m). Attention : pas de grammes, ni de centimètres, ni de g/m.
+#
+#    SÉRIE : une série est un ensemble de mesures réalisées avec une même corde, une même longueur
+#    et un même ordre n d'harmonique. La plupart des groupes n'auront qu'une seule série (la série 1).
+#    Si vous avez fait varier la corde, la longueur ou l'ordre n, numérotez vos séries 1, 2, 3, ...
+#
+#
+# Le fichier contient DEUX types de lignes : les lignes MESURE et les lignes RESULTAT.
+#
+# 1) Lignes MESURE (une ligne par point expérimental) - 8 colonnes :
+# -------------------------------------------------------------------
+#    Série ; n ; Masse ; Delta masse ; Fréquence ; Delta fréquence ; Longueur ; Delta longueur
+#
+#      - Série : numéro de la série (1 si vous n'en avez qu'une),
+#      - n     : ordre de la fréquence naturelle mesurée (1 pour la fréquence fondamentale),
+#      - Masse : masse TOTALE de l'objet suspendu (récipient compris), en kg,
+#      - Fréquence : fréquence mesurée, en Hz,
+#      - Longueur  : longueur de la partie vibrante de la corde, en m.
+#    Chaque grandeur est suivie de son incertitude (même unité).
+#    Si la longueur ne change pas, vous devez quand même la réécrire à chaque ligne.
+#
+# 2) Lignes RESULTAT (une ligne par série) - 7 colonnes, la première étant le mot RESULTAT :
+# -------------------------------------------------------------------------------------------
+#    RESULTAT ; Série ; mu_exp ; Delta mu_exp ; Source ; mu_ref ; Delta mu_ref
+#
+#      - Série  : numéro de la série concernée,
+#      - mu_exp : masse linéique déduite de VOTRE régression linéaire, en kg/m (même valeur que sur votre graphique),
+#      - Source : origine de votre valeur de référence mu_ref, à choisir parmi :
+#                   REF    : corde de référence fournie par l'équipe encadrante,
+#                   BAL1, BAL2 ou BAL3 : mesure à la micro-balance de votre échantillon numéro 1, 2 ou 3
+#                            (même numéro que celui inscrit sur l'emballage de l'échantillon),
+#                   AUTRE  : autre méthode (à décrire dans l'annexe facultative),
+#                   AUCUNE : pas de valeur de référence. Dans ce cas, écrivez '-' pour mu_ref et Delta mu_ref.
+#      - mu_ref : valeur de référence, en kg/m, suivie de son incertitude.
+#
+#
+# Ci-dessous, un exemple de fichier bien complété (valeurs génériques à remplacer par les vôtres).
+# Dans cet exemple, le groupe a mesuré la fréquence fondamentale (série 1) puis la deuxième
+# fréquence naturelle n = 2 (série 2) avec la même corde, dont la masse linéique a été mesurée
+# à la micro-balance (échantillon numéro 1).
+#
+# =====================================================================================================
+#  MESURES
+#  Série ; n ; Masse [kg] ; Delta masse [kg] ; Fréquence [Hz] ; Delta fréquence [Hz] ; Longueur [m] ; Delta longueur [m]
+# =====================================================================================================
+1 ; 1 ; 1.521 ; 0.005 ; 111 ; 1 ; 0.435 ; 0.005
+1 ; 1 ; 1.417 ; 0.005 ; 106 ; 1 ; 0.435 ; 0.005
+1 ; 1 ; 1.271 ; 0.005 ; 100 ; 1 ; 0.435 ; 0.005
+1 ; 1 ; 1.201 ; 0.005 ; 97 ; 1 ; 0.435 ; 0.005
+1 ; 1 ; 1.145 ; 0.005 ; 95 ; 1 ; 0.435 ; 0.005
+1 ; 1 ; 1.111 ; 0.005 ; 92 ; 1 ; 0.435 ; 0.005
+1 ; 1 ; 0.851 ; 0.005 ; 82 ; 1 ; 0.435 ; 0.005
+2 ; 1 ; 1.593 ; 0.005 ; 61.5 ; 1 ; 0.804 ; 0.005
+2 ; 1 ; 1.481 ; 0.005 ; 58.6 ; 1 ; 0.804 ; 0.005
+2 ; 1 ; 1.352 ; 0.005 ; 55.7 ; 1 ; 0.804 ; 0.005
+2 ; 1 ; 1.272 ; 0.005 ; 54 ; 1 ; 0.804 ; 0.005
+2 ; 1 ; 1.17 ; 0.005 ; 52.7 ; 1 ; 0.804 ; 0.005
+2 ; 1 ; 1.084 ; 0.005 ; 51.3 ; 1 ; 0.804 ; 0.005
+2 ; 1 ; 0.876 ; 0.005 ; 46.7 ; 1 ; 0.804 ; 0.005
+
+
+
+# =====================================================================================================
+#  RESULTATS
+#  RESULTAT ; Série ; mu_exp [kg/m] ; Delta mu_exp [kg/m] ; Source ; mu_ref [kg/m] ; Delta mu_ref [kg/m]
+# =====================================================================================================
+RESULTAT ; 1 ; 1.643e-3 ; 0.04e-3 ; REF ; 1.790e-3 ; 0.002e-3
+RESULTAT ; 2 ; 1.609e-3 ; 0.04e-3 ; REF ; 1.790e-3 ; 0.002e-3
