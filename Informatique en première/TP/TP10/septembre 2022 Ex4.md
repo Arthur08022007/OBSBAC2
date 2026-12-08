@@ -28,6 +28,8 @@ Par exemple, la ligne de texte composée des mots `"introduction"`, `"a"`, `"l"`
 
 ### a) Type `struct element_ligne`
 
+Chaque élément contient un pointeur vers la chaîne représentant le mot et un pointeur vers l’élément suivant. Comme le type se référence lui-même, on lui donne une étiquette (`struct element_ligne`).
+
 ```c
 struct element_ligne
 {
@@ -37,6 +39,8 @@ struct element_ligne
 ```
 
 ### b) Fonction de calcul de la longueur
+
+On parcourt la liste en additionnant les longueurs des mots, obtenues avec `strlen`. Pour chaque élément qui possède un successeur, on compte un caractère supplémentaire correspondant à l’espace qui sépare deux mots consécutifs.
 
 ```c
 #include <string.h>
@@ -57,6 +61,8 @@ unsigned longueur_ligne(struct element_ligne *e)
 ```
 
 ### c) Fonction de construction de la chaîne
+
+On alloue un bloc de taille égale à la longueur de la ligne, calculée par la fonction du point (b), plus un octet pour le terminateur ; en cas d’échec, on retourne le pointeur vide. On parcourt ensuite la liste avec un pointeur `p` qui désigne la prochaine position libre dans la chaîne : chaque mot y est recopié avec `memcpy`, puis suivi d’un espace s’il reste un mot, ou du terminateur `'\0'` s’il s’agit du dernier. Le pointeur `p` avance alors de la longueur du mot plus un.
 
 ```c
 #include <stdlib.h>

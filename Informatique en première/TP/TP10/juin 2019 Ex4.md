@@ -20,6 +20,8 @@ Il est permis de définir des fonctions auxiliaires de votre choix, mais pas de 
 
 ### a) Type `personne`
 
+Le nom et le prénom sont deux chaînes de caractères. Pour retenir au plus 20 caractères, chaque tableau doit compter 21 éléments, le dernier servant au terminateur `'\0'`.
+
 ```c
 typedef struct
 {
@@ -29,6 +31,10 @@ typedef struct
 ```
 
 ### b) Fonctions de comparaison
+
+Une fonction auxiliaire `chaines_egales` parcourt les deux chaînes en parallèle, caractère par caractère, tant que l’une des deux n’est pas terminée. À chaque position, les deux caractères sont acceptés s’ils sont identiques, ou si l’un est une lettre majuscule dont la minuscule correspondante (obtenue en ajoutant `'a' - 'A'`) est égale à l’autre. Dans tous les autres cas, les chaînes diffèrent et on retourne `0` ; cela couvre aussi le cas de chaînes de longueurs différentes, puisque le terminateur de la plus courte est alors comparé à un caractère non nul. Si le parcours se termine sans différence, on retourne `1`.
+
+Deux personnes sont égales si leurs noms sont égaux et leurs prénoms aussi : `personnes_egales` appelle donc deux fois la fonction auxiliaire.
 
 ```c
 int chaines_egales(char *s1, char *s2)

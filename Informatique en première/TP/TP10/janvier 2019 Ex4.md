@@ -23,6 +23,8 @@
 
 ### a) Types `point` et `segment`
 
+Un point est décrit par deux champs réels `x` et `y`. Un segment contient deux champs de type `point` : il faut donc définir `point` avant `segment`.
+
 ```c
 typedef struct
 {
@@ -36,6 +38,8 @@ typedef struct
 ```
 
 ### b) Fonction de création
+
+On alloue dynamiquement un bloc de la taille d’un `segment` à l’aide de `malloc`. Si l’allocation échoue, on retourne le pointeur vide. Sinon, on recopie les quatre coordonnées dans les champs de l’origine et de la destination, puis on retourne le pointeur vers le segment.
 
 ```c
 #include <stdlib.h>
@@ -59,6 +63,8 @@ segment *creer_segment(double x1, double y1,
 ```
 
 ### c) Fonction de libération
+
+La représentation d’un segment tient dans un seul bloc alloué par `malloc` (les deux points sont contenus dans la structure, et non pointés par elle). Il suffit donc d’un seul appel à `free`.
 
 ```c
 #include <stdlib.h>
