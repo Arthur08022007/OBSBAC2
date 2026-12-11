@@ -27,18 +27,25 @@
         "a": 1,
         "rgb": 7935
       }
+    },
+    {
+      "query": "path:\"CHIM0286-1 - Éléments de thermodynamique\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16753152
+      }
     }
   ],
   "collapse-display": false,
-  "showArrow": true,
+  "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 0.767283282495326,
-  "lineSizeMultiplier": 1.16360326675194,
+  "nodeSizeMultiplier": 0.887336416412477,
+  "lineSizeMultiplier": 1.21663878775952,
   "collapse-forces": false,
-  "centerStrength": 0.484109022926301,
-  "repelStrength": 10.5405405405405,
+  "centerStrength": 0.533011905933287,
+  "repelStrength": 9.89478027645967,
   "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 0.3723587058993677,
-  "close": false
+  "scale": 0.3633795614772706,
+  "close": true
 }

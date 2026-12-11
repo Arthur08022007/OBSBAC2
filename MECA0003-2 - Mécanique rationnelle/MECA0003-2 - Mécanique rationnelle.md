@@ -58,6 +58,7 @@ Les vecteurs sont en gras : $\mathbf s$ position, $\dot{\mathbf s}$ vitesse, $\d
 
 ## Méthodes et examen
 
+- [[Méthodes de résolution]] : un algorithme de résolution par type d'exercice, tiré des examens 2023-2026 et des TP
 - [[Méthode - point matériel]]
 - [[Méthode - solide]]
 - [[Questions de théorie]]

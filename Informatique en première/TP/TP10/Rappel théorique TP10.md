@@ -60,15 +60,15 @@ Une variable locale disparaît à la fin de la fonction qui la définit : une fo
 ```c
 #include <stdlib.h>
 
-point *creer_point(double x, double y)
+point *creer_point(double x, double y) 
 {
     point *p;
 
-    p = malloc(sizeof(point));   /* taille du type, en octets */
-    if (!p)                      /* échec : malloc retourne le pointeur vide */
+    p = malloc(sizeof(point));/* taille du type, en octets */
+    if (!p)    /* échec : malloc retourne le pointeur vide */
         return NULL;
 
-    p -> x = x;                  /* le bloc n'est pas initialisé par malloc */
+    p -> x = x; /* le bloc n'est pas initialisé par malloc */
     p -> y = y;
 
     return p;
