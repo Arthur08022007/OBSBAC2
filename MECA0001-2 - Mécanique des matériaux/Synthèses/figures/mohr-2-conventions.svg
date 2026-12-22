@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="Helvetica, Arial, sans-serif"><title>Convention de signe de Mohr</title><rect width="720" height="300" rx="8" fill="#fff"/><text x="90.0" y="40.2" fill="#1f5fbf" font-size="15" text-anchor="middle" font-weight="bold">σ &gt; 0 : traction</text>
+<polygon points="60.0,135.0 120.0,135.0 120.0,195.0 60.0,195.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<polygon points="162.0,165.0 152.0,169.2 152.0,160.8" fill="#1f5fbf"/>
+<line x1="126.0" y1="165.0" x2="153.0" y2="165.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<polygon points="18.0,165.0 28.0,160.8 28.0,169.2" fill="#1f5fbf"/>
+<line x1="54.0" y1="165.0" x2="27.0" y2="165.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="90.0" y="269.6" fill="#888" font-size="13" text-anchor="middle">la contrainte sort</text>
+<text x="270.0" y="40.2" fill="#1f5fbf" font-size="15" text-anchor="middle" font-weight="bold">σ &lt; 0 : compression</text>
+<polygon points="240.0,135.0 300.0,135.0 300.0,195.0 240.0,195.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<polygon points="306.0,165.0 316.0,160.8 316.0,169.2" fill="#1f5fbf"/>
+<line x1="342.0" y1="165.0" x2="315.0" y2="165.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<polygon points="234.0,165.0 224.0,169.2 224.0,160.8" fill="#1f5fbf"/>
+<line x1="198.0" y1="165.0" x2="225.0" y2="165.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="270.0" y="269.6" fill="#888" font-size="13" text-anchor="middle">la contrainte entre</text>
+<text x="450.0" y="40.2" fill="#c62828" font-size="15" text-anchor="middle" font-weight="bold">τ &gt; 0 : horlogique</text>
+<polygon points="420.0,135.0 480.0,135.0 480.0,195.0 420.0,195.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<polygon points="492.0,191.0 487.8,181.0 496.2,181.0" fill="#c62828"/>
+<line x1="492.0" y1="139.0" x2="492.0" y2="182.0" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="408.0,139.0 412.2,149.0 403.8,149.0" fill="#c62828"/>
+<line x1="408.0" y1="191.0" x2="408.0" y2="148.0" stroke="#c62828" stroke-width="2.2"/>
+<polyline fill="none" stroke="#d9730d" stroke-width="2" points="436.1,157.0 437.2,155.4 438.4,154.0 439.8,152.7 441.3,151.6 442.9,150.7 444.7,149.9 446.5,149.4 448.3,149.1 450.2,149.0 452.1,149.1 453.9,149.5 455.7,150.1 457.4,150.8 459.1,151.8 460.5,153.0 461.9,154.3 463.1,155.8 464.1,157.4 464.9,159.1 465.5,160.9 465.8,162.7 466.0,164.6 465.9,166.5 465.7,168.3 465.2,170.1 464.4,171.9 463.5,173.5 462.4,175.1 461.2,176.5 459.7,177.7 458.2,178.8 456.5,179.6 454.7,180.3 452.9,180.7 451.0,181.0"/>
+<polygon points="442.0,178.9 452.7,177.0 450.8,185.2" fill="#d9730d"/>
+<line x1="451.0" y1="181.0" x2="450.8" y2="180.9" stroke="#d9730d" stroke-width="2"/>
+<text x="450.0" y="269.6" fill="#888" font-size="13" text-anchor="middle">fait tourner l’élément ↻</text>
+<text x="630.0" y="40.2" fill="#c62828" font-size="15" text-anchor="middle" font-weight="bold">τ &lt; 0 : antihorlogique</text>
+<polygon points="600.0,135.0 660.0,135.0 660.0,195.0 600.0,195.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<polygon points="672.0,139.0 676.2,149.0 667.8,149.0" fill="#c62828"/>
+<line x1="672.0" y1="191.0" x2="672.0" y2="148.0" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="588.0,191.0 583.8,181.0 592.2,181.0" fill="#c62828"/>
+<line x1="588.0" y1="139.0" x2="588.0" y2="182.0" stroke="#c62828" stroke-width="2.2"/>
+<polyline fill="none" stroke="#d9730d" stroke-width="2" points="643.9,157.0 642.8,155.4 641.6,154.0 640.2,152.7 638.7,151.6 637.1,150.7 635.3,149.9 633.5,149.4 631.7,149.1 629.8,149.0 627.9,149.1 626.1,149.5 624.3,150.1 622.6,150.8 620.9,151.8 619.5,153.0 618.1,154.3 616.9,155.8 615.9,157.4 615.1,159.1 614.5,160.9 614.2,162.7 614.0,164.6 614.1,166.5 614.3,168.3 614.8,170.1 615.6,171.9 616.5,173.5 617.6,175.1 618.8,176.5 620.3,177.7 621.8,178.8 623.5,179.6 625.3,180.3 627.1,180.7 629.0,181.0"/>
+<polygon points="638.0,178.9 629.2,185.2 627.3,177.0" fill="#d9730d"/>
+<line x1="629.0" y1="181.0" x2="629.2" y2="180.9" stroke="#d9730d" stroke-width="2"/>
+<text x="630.0" y="269.6" fill="#888" font-size="13" text-anchor="middle">fait tourner l’élément ↺</text>
+<line x1="180.0" y1="20.0" x2="180.0" y2="280.0" stroke="#ddd" stroke-width="1"/>
+<line x1="360.0" y1="20.0" x2="360.0" y2="280.0" stroke="#ddd" stroke-width="1"/>
+<line x1="540.0" y1="20.0" x2="540.0" y2="280.0" stroke="#ddd" stroke-width="1"/></svg>

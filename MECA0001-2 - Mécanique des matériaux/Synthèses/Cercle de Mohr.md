@@ -12,6 +12,10 @@ $\sigma_{ij}$ agit sur la facette de normale $\mathbf e_i$, dans la direction $\
 
 **Réciprocité des contraintes tangentielles** : $\sigma_{12} = \sigma_{21}$, par l'équilibre en rotation de l'élément. Le tenseur est donc symétrique et diagonalisable : il existe deux facettes perpendiculaires sans $\tau$, les **facettes principales**.
 
+![[mohr-1-element.svg|420]]
+
+*Toutes les contraintes sont dessinées positives. Attention au repère du cours : $\mathbf e_1$ vers la droite, $\mathbf e_2$ vers le **bas**.*
+
 ## Deux conventions de signe
 
 | | $\sigma$ | $\tau$ |
@@ -21,9 +25,17 @@ $\sigma_{ij}$ agit sur la facette de normale $\mathbf e_i$, dans la direction $\
 
 Les deux points de départ sont donc $A = (\sigma_{11},\ \sigma_{12})$ et $B = (\sigma_{22},\ -\sigma_{21})$.
 
+![[mohr-2-conventions.svg|650]]
+
+*Sur le premier schéma, $\sigma_{12}$ (facettes verticales) fait tourner l'élément dans le sens horlogique, donc $\tau_A = +\sigma_{12}$. $\sigma_{21}$ (facettes horizontales) le fait tourner dans l'autre sens, donc $\tau_B = -\sigma_{21}$.*
+
 ## Équations
 
 Pour une facette tournée de $\alpha$ :
+
+![[mohr-3-facette.svg|440]]
+
+*$\alpha$ est l'angle entre $\mathbf e_1$ et la normale à la facette, positif dans le sens horlogique.*
 
 $$\sigma = \frac{\sigma_{11}+\sigma_{22}}{2} + \frac{\sigma_{11}-\sigma_{22}}{2}\cos 2\alpha + \sigma_{12}\sin 2\alpha \qquad \tau = -\frac{\sigma_{11}-\sigma_{22}}{2}\sin 2\alpha + \sigma_{12}\cos 2\alpha$$
 
@@ -35,6 +47,10 @@ Contraintes principales et cisaillement maximal :
 
 $$\sigma_{1,2} = a \pm R \qquad \tau_{max} = R$$
 
+![[mohr-4-cercle.svg|560]]
+
+*Tourner la facette de $\alpha$ fait tourner le point de $2\alpha$ sur le cercle, dans le même sens. $\alpha_p$ est l'angle qui mène de $A$ à la facette principale 1.*
+
 ## Construction graphique
 
 1. Placer $A$ et $B$ (convention Mohr). Le segment $AB$ coupe l'axe $\sigma$ au **centre** $(a, 0)$.
@@ -45,11 +61,27 @@ $$\sigma_{1,2} = a \pm R \qquad \tau_{max} = R$$
 
 > [!warning] Toujours tracer des parallèles **à la facette**, jamais à sa normale (piège relevé dans le corrigé du TP Mohr).
 
+Exemple de la synthèse 2019, $\sigma_{11} = 30$, $\sigma_{22} = -10$, $\sigma_{12} = 20$, d'où $a = 10$ et $R = 28{,}3$ :
+
+![[mohr-5-pole.svg|700]]
+
+*Chaque droite issue du pôle est parallèle à la facette de même couleur dessinée à gauche (hachures côté matière).*
+
+Le même état de contrainte, vu sur trois orientations de l'élément :
+
+![[mohr-6-orientations.svg|700]]
+
+*Les valeurs sont des intensités, le sens des flèches donne le signe. Une flèche qui entre dans l'élément est une compression.*
+
 ## Cas particulier des poutres
 
 Dans une poutre, on a presque toujours $\sigma_{11} = \sigma$, $\sigma_{22} = 0$ et $\sigma_{12} = \tau$ :
 
 $$\sigma_{1,2} = \frac{\sigma}{2} \pm \frac12\sqrt{\sigma^2 + 4\tau^2}$$
+
+![[mohr-7-poutre.svg|650]]
+
+*Dès que $\tau \ne 0$, le cercle déborde à gauche de l'origine : $\sigma_1 > 0$ et $\sigma_2 < 0$.*
 
 C'est d'où viennent les formes « poutre » de Tresca et de von Mises : voir [[Critères de résistance]].
 

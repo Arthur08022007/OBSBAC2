@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="400" viewBox="0 0 520 400" font-family="Helvetica, Arial, sans-serif"><title>Élément infinitésimal et contraintes positives</title><rect width="520" height="400" rx="8" fill="#fff"/><polygon points="90.0,40.0 80.0,44.2 80.0,35.8" fill="#888"/>
+<line x1="40.0" y1="40.0" x2="81.0" y2="40.0" stroke="#888" stroke-width="1.6"/>
+<polygon points="40.0,90.0 35.8,80.0 44.2,80.0" fill="#888"/>
+<line x1="40.0" y1="40.0" x2="40.0" y2="81.0" stroke="#888" stroke-width="1.6"/>
+<text x="103.0" y="45.6" fill="#888" font-size="16" text-anchor="middle">e<tspan dy="4.5" font-size="11.2">1</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="40.0" y="107.6" fill="#888" font-size="16" text-anchor="middle">e<tspan dy="4.5" font-size="11.2">2</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="217.0,147.0 333.0,147.0 333.0,263.0 217.0,263.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<polygon points="405.0,205.0 395.0,209.2 395.0,200.8" fill="#1f5fbf"/>
+<line x1="355.0" y1="205.0" x2="396.0" y2="205.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="425.0" y="210.6" fill="#1f5fbf" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">11</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="344.0,251.4 339.8,241.4 348.2,241.4" fill="#c62828"/>
+<line x1="344.0" y1="158.6" x2="344.0" y2="242.4" stroke="#c62828" stroke-width="2.2"/>
+<text x="362.0" y="259.3" fill="#c62828" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">12</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="145.0,205.0 155.0,200.8 155.0,209.2" fill="#1f5fbf"/>
+<line x1="195.0" y1="205.0" x2="154.0" y2="205.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="125.0" y="210.6" fill="#1f5fbf" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">11</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="206.0,158.6 210.2,168.6 201.8,168.6" fill="#c62828"/>
+<line x1="206.0" y1="251.4" x2="206.0" y2="167.6" stroke="#c62828" stroke-width="2.2"/>
+<text x="188.0" y="161.9" fill="#c62828" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">12</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="275.0,335.0 270.8,325.0 279.2,325.0" fill="#1f5fbf"/>
+<line x1="275.0" y1="285.0" x2="275.0" y2="326.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="275.0" y="360.6" fill="#1f5fbf" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">22</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="321.4,274.0 311.4,278.2 311.4,269.8" fill="#c62828"/>
+<line x1="228.6" y1="274.0" x2="312.4" y2="274.0" stroke="#c62828" stroke-width="2.2"/>
+<text x="323.7" y="297.6" fill="#c62828" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">21</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="275.0,75.0 279.2,85.0 270.8,85.0" fill="#1f5fbf"/>
+<line x1="275.0" y1="125.0" x2="275.0" y2="84.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="275.0" y="60.6" fill="#1f5fbf" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">22</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<polygon points="228.6,136.0 238.6,131.8 238.6,140.2" fill="#c62828"/>
+<line x1="321.4" y1="136.0" x2="237.6" y2="136.0" stroke="#c62828" stroke-width="2.2"/>
+<text x="226.3" y="123.6" fill="#c62828" font-size="16" text-anchor="middle">σ<tspan dy="4.5" font-size="11.2">21</tspan><tspan dy="-4.5">&#8203;</tspan></text></svg>
