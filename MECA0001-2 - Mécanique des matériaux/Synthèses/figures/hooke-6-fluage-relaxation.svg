@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" font-family="Helvetica, Arial, sans-serif"><title>Fluage et relaxation</title><rect width="760" height="260" rx="8" fill="#fff"/><line x1="380.0" y1="15.0" x2="380.0" y2="245.0" stroke="#ddd" stroke-width="1"/>
+<text x="190.0" y="31.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Fluage</text>
+<polygon points="160.0,205.0 150.0,209.2 150.0,200.8" fill="#222"/>
+<line x1="45.0" y1="205.0" x2="151.0" y2="205.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="45.0,75.0 49.2,85.0 40.8,85.0" fill="#222"/>
+<line x1="45.0" y1="205.0" x2="45.0" y2="84.0" stroke="#222" stroke-width="1.6"/>
+<text x="173.0" y="210.6" fill="#222" font-size="16" text-anchor="middle">t</text>
+<text x="30.0" y="84.6" fill="#222" font-size="16" text-anchor="middle">σ</text>
+<path d="M45,125 H150" fill="none" stroke="#222" stroke-width="2.6"/>
+<text x="103.0" y="239.6" fill="#888" font-size="13" text-anchor="middle">imposée constante</text>
+<polygon points="335.0,205.0 325.0,209.2 325.0,200.8" fill="#222"/>
+<line x1="220.0" y1="205.0" x2="326.0" y2="205.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="220.0,75.0 224.2,85.0 215.8,85.0" fill="#222"/>
+<line x1="220.0" y1="205.0" x2="220.0" y2="84.0" stroke="#222" stroke-width="1.6"/>
+<text x="348.0" y="210.6" fill="#222" font-size="16" text-anchor="middle">t</text>
+<text x="205.0" y="84.6" fill="#222" font-size="16" text-anchor="middle">ε</text>
+<path d="M220,205 V160 C245,120 280,107 325,97" fill="none" stroke="#1f5fbf" stroke-width="2.6"/>
+<text x="278.0" y="239.6" fill="#1f5fbf" font-size="13" text-anchor="middle">croît</text>
+<text x="570.0" y="31.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Relaxation</text>
+<polygon points="540.0,205.0 530.0,209.2 530.0,200.8" fill="#222"/>
+<line x1="425.0" y1="205.0" x2="531.0" y2="205.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="425.0,75.0 429.2,85.0 420.8,85.0" fill="#222"/>
+<line x1="425.0" y1="205.0" x2="425.0" y2="84.0" stroke="#222" stroke-width="1.6"/>
+<text x="553.0" y="210.6" fill="#222" font-size="16" text-anchor="middle">t</text>
+<text x="410.0" y="84.6" fill="#222" font-size="16" text-anchor="middle">ε</text>
+<path d="M425,125 H530" fill="none" stroke="#222" stroke-width="2.6"/>
+<text x="483.0" y="239.6" fill="#888" font-size="13" text-anchor="middle">imposée constante</text>
+<polygon points="715.0,205.0 705.0,209.2 705.0,200.8" fill="#222"/>
+<line x1="600.0" y1="205.0" x2="706.0" y2="205.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="600.0,75.0 604.2,85.0 595.8,85.0" fill="#222"/>
+<line x1="600.0" y1="205.0" x2="600.0" y2="84.0" stroke="#222" stroke-width="1.6"/>
+<text x="728.0" y="210.6" fill="#222" font-size="16" text-anchor="middle">t</text>
+<text x="585.0" y="84.6" fill="#222" font-size="16" text-anchor="middle">σ</text>
+<path d="M600,205 V97 C620,140 655,153 705,159" fill="none" stroke="#c62828" stroke-width="2.6"/>
+<text x="658.0" y="239.6" fill="#c62828" font-size="13" text-anchor="middle">diminue</text></svg>

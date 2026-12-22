@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" font-family="Helvetica, Arial, sans-serif"><title>Effet Poisson</title><rect width="620" height="300" rx="8" fill="#fff"/><rect x="190.0" y="100.0" width="220.0" height="90.0" fill="none" stroke="#888" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="160.0" y="112.0" width="280.0" height="66.0" fill="#dfeaf9" stroke="#1f5fbf" stroke-width="2"/>
+<polygon points="85.0,145.0 95.0,140.8 95.0,149.2" fill="#1f5fbf"/>
+<line x1="155.0" y1="145.0" x2="94.0" y2="145.0" stroke="#1f5fbf" stroke-width="3"/>
+<polygon points="515.0,145.0 505.0,149.2 505.0,140.8" fill="#1f5fbf"/>
+<line x1="445.0" y1="145.0" x2="506.0" y2="145.0" stroke="#1f5fbf" stroke-width="3"/>
+<text x="68.0" y="151.3" fill="#1f5fbf" font-size="18" text-anchor="middle">σ<tspan dy="5.0" font-size="12.6">x</tspan><tspan dy="-5.0">&#8203;</tspan></text>
+<text x="536.0" y="151.3" fill="#1f5fbf" font-size="18" text-anchor="middle">σ<tspan dy="5.0" font-size="12.6">x</tspan><tspan dy="-5.0">&#8203;</tspan></text>
+<polygon points="300.0,108.0 295.8,98.0 304.2,98.0" fill="#c62828"/>
+<line x1="300.0" y1="76.0" x2="300.0" y2="99.0" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="300.0,182.0 304.2,192.0 295.8,192.0" fill="#c62828"/>
+<line x1="300.0" y1="214.0" x2="300.0" y2="191.0" stroke="#c62828" stroke-width="2.2"/>
+<text x="318.0" y="85.2" fill="#c62828" font-size="15" text-anchor="start">se resserre : ε<tspan dy="4.2" font-size="10.5">y</tspan><tspan dy="-4.2">&#8203;</tspan> = −ν σ<tspan dy="4.2" font-size="10.5">x</tspan><tspan dy="-4.2">&#8203;</tspan> / E</text>
+<line x1="410.0" y1="195.0" x2="410.0" y2="232.0" stroke="#888" stroke-width="1.1" stroke-dasharray="4 3"/>
+<line x1="440.0" y1="182.0" x2="440.0" y2="232.0" stroke="#888" stroke-width="1.1" stroke-dasharray="4 3"/>
+<polygon points="440.0,225.0 430.0,229.2 430.0,220.8" fill="#d9730d"/>
+<line x1="410.0" y1="225.0" x2="431.0" y2="225.0" stroke="#d9730d" stroke-width="1.3"/>
+<polygon points="410.0,225.0 420.0,220.8 420.0,229.2" fill="#d9730d"/>
+<line x1="440.0" y1="225.0" x2="419.0" y2="225.0" stroke="#d9730d" stroke-width="1.3"/>
+<text x="425.0" y="251.2" fill="#d9730d" font-size="15" text-anchor="middle">s’allonge : ε<tspan dy="4.2" font-size="10.5">x</tspan><tspan dy="-4.2">&#8203;</tspan> = σ<tspan dy="4.2" font-size="10.5">x</tspan><tspan dy="-4.2">&#8203;</tspan> / E</text>
+<text x="190.0" y="250.6" fill="#888" font-size="13" text-anchor="middle">pointillés : forme au repos</text>
+<polygon points="75.0,40.0 65.0,44.2 65.0,35.8" fill="#888"/>
+<line x1="35.0" y1="40.0" x2="66.0" y2="40.0" stroke="#888" stroke-width="1.6"/>
+<polygon points="35.0,5.0 39.2,15.0 30.8,15.0" fill="#888"/>
+<line x1="35.0" y1="40.0" x2="35.0" y2="14.0" stroke="#888" stroke-width="1.6"/>
+<text x="86.0" y="45.6" fill="#888" font-size="16" text-anchor="middle">x</text>
+<text x="50.0" y="17.6" fill="#888" font-size="16" text-anchor="middle">y</text>
+<text x="310.0" y="287.6" fill="#888" font-size="13" text-anchor="middle">aucune force selon y, et pourtant la pièce se resserre (déformations exagérées)</text></svg>

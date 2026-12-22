@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="370" viewBox="0 0 780 370" font-family="Helvetica, Arial, sans-serif"><title>Allongement sous N et sous poids propre</title><rect width="780" height="370" rx="8" fill="#fff"/><text x="200.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Effort N constant</text>
+<text x="590.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Poids propre</text>
+<line x1="400.0" y1="15.0" x2="400.0" y2="355.0" stroke="#ddd" stroke-width="1"/>
+<line x1="40.0" y1="75.0" x2="40.0" y2="135.0" stroke="#222" stroke-width="3"/>
+<line x1="40.0" y1="75.0" x2="31.0" y2="83.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="85.0" x2="31.0" y2="93.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="95.0" x2="31.0" y2="103.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="105.0" x2="31.0" y2="113.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="115.0" x2="31.0" y2="123.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="125.0" x2="31.0" y2="133.0" stroke="#222" stroke-width="1.2"/>
+<rect x="40.0" y="85.0" width="220.0" height="40.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<text x="150.0" y="109.9" fill="#888" font-size="14" text-anchor="middle">au repos</text>
+<line x1="40.0" y1="180.0" x2="40.0" y2="240.0" stroke="#222" stroke-width="3"/>
+<line x1="40.0" y1="180.0" x2="31.0" y2="188.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="190.0" x2="31.0" y2="198.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="200.0" x2="31.0" y2="208.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="210.0" x2="31.0" y2="218.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="220.0" x2="31.0" y2="228.0" stroke="#222" stroke-width="1.2"/>
+<line x1="40.0" y1="230.0" x2="31.0" y2="238.0" stroke="#222" stroke-width="1.2"/>
+<rect x="40.0" y="190.0" width="265.0" height="40.0" fill="#dfeaf9" stroke="#222" stroke-width="2"/>
+<polygon points="360.0,210.0 350.0,214.2 350.0,205.8" fill="#1f5fbf"/>
+<line x1="305.0" y1="210.0" x2="351.0" y2="210.0" stroke="#1f5fbf" stroke-width="3"/>
+<text x="372.0" y="216.3" fill="#1f5fbf" font-size="18" text-anchor="middle">N</text>
+<line x1="260.0" y1="130.0" x2="260.0" y2="275.0" stroke="#888" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="305.0" y1="232.0" x2="305.0" y2="275.0" stroke="#888" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="260.0,265.0 250.0,269.2 250.0,260.8" fill="#888"/>
+<line x1="40.0" y1="265.0" x2="251.0" y2="265.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="40.0,265.0 50.0,260.8 50.0,269.2" fill="#888"/>
+<line x1="260.0" y1="265.0" x2="49.0" y2="265.0" stroke="#888" stroke-width="1.3"/>
+<text x="150.0" y="287.9" fill="#222" font-size="17" text-anchor="middle">L</text>
+<polygon points="305.0,265.0 295.0,269.2 295.0,260.8" fill="#d9730d"/>
+<line x1="260.0" y1="265.0" x2="296.0" y2="265.0" stroke="#d9730d" stroke-width="1.3"/>
+<polygon points="260.0,265.0 270.0,260.8 270.0,269.2" fill="#d9730d"/>
+<line x1="305.0" y1="265.0" x2="269.0" y2="265.0" stroke="#d9730d" stroke-width="1.3"/>
+<text x="283.0" y="289.9" fill="#d9730d" font-size="17" text-anchor="middle">ΔL</text>
+<text x="200.0" y="333.6" fill="#222" font-size="16" text-anchor="middle">ΔL = NL / (EA)   ;   ε = ΔL / L</text>
+<line x1="445.0" y1="60.0" x2="515.0" y2="60.0" stroke="#222" stroke-width="3"/>
+<line x1="449.0" y1="60.0" x2="457.0" y2="51.0" stroke="#222" stroke-width="1.2"/>
+<line x1="459.0" y1="60.0" x2="467.0" y2="51.0" stroke="#222" stroke-width="1.2"/>
+<line x1="469.0" y1="60.0" x2="477.0" y2="51.0" stroke="#222" stroke-width="1.2"/>
+<line x1="479.0" y1="60.0" x2="487.0" y2="51.0" stroke="#222" stroke-width="1.2"/>
+<line x1="489.0" y1="60.0" x2="497.0" y2="51.0" stroke="#222" stroke-width="1.2"/>
+<line x1="499.0" y1="60.0" x2="507.0" y2="51.0" stroke="#222" stroke-width="1.2"/>
+<line x1="509.0" y1="60.0" x2="517.0" y2="51.0" stroke="#222" stroke-width="1.2"/>
+<rect x="460.0" y="60.0" width="40.0" height="220.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<polygon points="480.0,129.0 475.8,119.0 484.2,119.0" fill="#7b3fb5"/>
+<line x1="480.0" y1="95.0" x2="480.0" y2="120.0" stroke="#7b3fb5" stroke-width="2.2"/>
+<polygon points="480.0,184.0 475.8,174.0 484.2,174.0" fill="#7b3fb5"/>
+<line x1="480.0" y1="150.0" x2="480.0" y2="175.0" stroke="#7b3fb5" stroke-width="2.2"/>
+<polygon points="480.0,239.0 475.8,229.0 484.2,229.0" fill="#7b3fb5"/>
+<line x1="480.0" y1="205.0" x2="480.0" y2="230.0" stroke="#7b3fb5" stroke-width="2.2"/>
+<text x="480.0" y="303.9" fill="#7b3fb5" font-size="17" text-anchor="middle">γ</text>
+<polygon points="435.0,200.0 439.2,210.0 430.8,210.0" fill="#888"/>
+<line x1="435.0" y1="280.0" x2="435.0" y2="209.0" stroke="#888" stroke-width="1.5"/>
+<text x="421.0" y="210.6" fill="#888" font-size="16" text-anchor="middle">x</text>
+<line x1="560.0" y1="280.0" x2="560.0" y2="60.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="560.0,280.0 560.0,60.0 670.0,60.0" fill="#dfeaf9" stroke="#1f5fbf" stroke-width="2"/>
+<polygon points="650.0,100.0 640.0,104.2 640.0,95.8" fill="#1f5fbf"/>
+<line x1="560.0" y1="100.0" x2="641.0" y2="100.0" stroke="#1f5fbf" stroke-width="1.4"/>
+<polygon points="627.5,145.0 617.5,149.2 617.5,140.8" fill="#1f5fbf"/>
+<line x1="560.0" y1="145.0" x2="618.5" y2="145.0" stroke="#1f5fbf" stroke-width="1.4"/>
+<polygon points="605.0,190.0 595.0,194.2 595.0,185.8" fill="#1f5fbf"/>
+<line x1="560.0" y1="190.0" x2="596.0" y2="190.0" stroke="#1f5fbf" stroke-width="1.4"/>
+<polygon points="582.5,235.0 572.5,239.2 572.5,230.8" fill="#1f5fbf"/>
+<line x1="560.0" y1="235.0" x2="573.5" y2="235.0" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="686.0" y="81.2" fill="#1f5fbf" font-size="15" text-anchor="start">σ<tspan dy="4.2" font-size="10.5">max</tspan><tspan dy="-4.2">&#8203;</tspan> = γL</text>
+<text x="648.0" y="195.6" fill="#1f5fbf" font-size="16" text-anchor="start">σ(x) = γx</text>
+<text x="576.0" y="300.6" fill="#888" font-size="13" text-anchor="start">σ = 0 au bout libre</text>
+<text x="590.0" y="340.6" fill="#222" font-size="16" text-anchor="middle">ΔL = γL² / (2E)</text></svg>

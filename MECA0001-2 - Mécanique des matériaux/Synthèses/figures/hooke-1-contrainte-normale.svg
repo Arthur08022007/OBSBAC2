@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="290" viewBox="0 0 700 290" font-family="Helvetica, Arial, sans-serif"><title>Contrainte normale uniforme</title><rect width="700" height="290" rx="8" fill="#fff"/><text x="175.0" y="33.6" fill="#1f5fbf" font-size="16" text-anchor="middle" font-weight="bold">Traction : N &gt; 0, σ &gt; 0</text>
+<rect x="100.0" y="95.0" width="110.0" height="90.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<line x1="80.0" y1="140.0" x2="290.0" y2="140.0" stroke="#888" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<polygon points="35.0,140.0 45.0,135.8 45.0,144.2" fill="#222"/>
+<line x1="92.0" y1="140.0" x2="44.0" y2="140.0" stroke="#222" stroke-width="3"/>
+<text x="28.0" y="126.3" fill="#222" font-size="18" text-anchor="middle">N</text>
+<polygon points="262.0,103.0 252.0,107.2 252.0,98.8" fill="#1f5fbf"/>
+<line x1="212.0" y1="103.0" x2="253.0" y2="103.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<polygon points="262.0,121.5 252.0,125.7 252.0,117.3" fill="#1f5fbf"/>
+<line x1="212.0" y1="121.5" x2="253.0" y2="121.5" stroke="#1f5fbf" stroke-width="2.2"/>
+<polygon points="262.0,140.0 252.0,144.2 252.0,135.8" fill="#1f5fbf"/>
+<line x1="212.0" y1="140.0" x2="253.0" y2="140.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<polygon points="262.0,158.5 252.0,162.7 252.0,154.3" fill="#1f5fbf"/>
+<line x1="212.0" y1="158.5" x2="253.0" y2="158.5" stroke="#1f5fbf" stroke-width="2.2"/>
+<polygon points="262.0,177.0 252.0,181.2 252.0,172.8" fill="#1f5fbf"/>
+<line x1="212.0" y1="177.0" x2="253.0" y2="177.0" stroke="#1f5fbf" stroke-width="2.2"/>
+<text x="300.0" y="123.6" fill="#1f5fbf" font-size="16" text-anchor="middle">σ = N/A</text>
+<text x="210.0" y="211.6" fill="#888" font-size="13" text-anchor="middle">coupe d’aire A</text>
+<text x="525.0" y="33.6" fill="#c62828" font-size="16" text-anchor="middle" font-weight="bold">Compression : N &lt; 0, σ &lt; 0</text>
+<rect x="450.0" y="95.0" width="110.0" height="90.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<line x1="430.0" y1="140.0" x2="640.0" y2="140.0" stroke="#888" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+<polygon points="442.0,140.0 432.0,144.2 432.0,135.8" fill="#222"/>
+<line x1="385.0" y1="140.0" x2="433.0" y2="140.0" stroke="#222" stroke-width="3"/>
+<text x="378.0" y="126.3" fill="#222" font-size="18" text-anchor="middle">N</text>
+<polygon points="562.0,103.0 572.0,98.8 572.0,107.2" fill="#c62828"/>
+<line x1="612.0" y1="103.0" x2="571.0" y2="103.0" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="562.0,121.5 572.0,117.3 572.0,125.7" fill="#c62828"/>
+<line x1="612.0" y1="121.5" x2="571.0" y2="121.5" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="562.0,140.0 572.0,135.8 572.0,144.2" fill="#c62828"/>
+<line x1="612.0" y1="140.0" x2="571.0" y2="140.0" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="562.0,158.5 572.0,154.3 572.0,162.7" fill="#c62828"/>
+<line x1="612.0" y1="158.5" x2="571.0" y2="158.5" stroke="#c62828" stroke-width="2.2"/>
+<polygon points="562.0,177.0 572.0,172.8 572.0,181.2" fill="#c62828"/>
+<line x1="612.0" y1="177.0" x2="571.0" y2="177.0" stroke="#c62828" stroke-width="2.2"/>
+<text x="650.0" y="123.6" fill="#c62828" font-size="16" text-anchor="middle">σ = N/A</text>
+<text x="560.0" y="211.6" fill="#888" font-size="13" text-anchor="middle">coupe d’aire A</text>
+<text x="350.0" y="262.9" fill="#888" font-size="14" text-anchor="middle">N passe par le centre de gravité : σ est la même en tout point de la coupe</text>
+<line x1="350.0" y1="20.0" x2="350.0" y2="225.0" stroke="#ddd" stroke-width="1"/></svg>

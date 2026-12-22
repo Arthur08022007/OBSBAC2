@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Helvetica, Arial, sans-serif"><title>Comportements idéalisés</title><rect width="900" height="300" rx="8" fill="#fff"/><text x="125.0" y="28.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">Élastique</text>
+<text x="125.0" y="46.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">linéaire</text>
+<polygon points="190.0,235.0 180.0,239.2 180.0,230.8" fill="#222"/>
+<line x1="45.0" y1="235.0" x2="181.0" y2="235.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="45.0,70.0 49.2,80.0 40.8,80.0" fill="#222"/>
+<line x1="45.0" y1="235.0" x2="45.0" y2="79.0" stroke="#222" stroke-width="1.6"/>
+<text x="203.0" y="240.6" fill="#222" font-size="16" text-anchor="middle">ε</text>
+<text x="30.0" y="79.6" fill="#222" font-size="16" text-anchor="middle">σ</text>
+<path d="M45,235 L145,95" fill="none" stroke="#1f5fbf" stroke-width="2.6"/>
+<polygon points="83.0,208.6 85.4,198.0 92.2,202.9" fill="#d9730d"/>
+<line x1="117.0" y1="161.0" x2="88.2" y2="201.3" stroke="#d9730d" stroke-width="1.8"/>
+<text x="125.0" y="276.6" fill="#d9730d" font-size="13" text-anchor="middle">retour par le même chemin</text>
+<text x="347.0" y="28.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">Élastique</text>
+<text x="347.0" y="46.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">non linéaire</text>
+<polygon points="412.0,235.0 402.0,239.2 402.0,230.8" fill="#222"/>
+<line x1="267.0" y1="235.0" x2="403.0" y2="235.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="267.0,70.0 271.2,80.0 262.8,80.0" fill="#222"/>
+<line x1="267.0" y1="235.0" x2="267.0" y2="79.0" stroke="#222" stroke-width="1.6"/>
+<text x="425.0" y="240.6" fill="#222" font-size="16" text-anchor="middle">ε</text>
+<text x="252.0" y="79.6" fill="#222" font-size="16" text-anchor="middle">σ</text>
+<path d="M267,235 Q297,115 387,95" fill="none" stroke="#1f5fbf" stroke-width="2.6"/>
+<polygon points="303.0,183.0 306.1,172.6 312.6,177.9" fill="#d9730d"/>
+<line x1="339.0" y1="139.0" x2="308.7" y2="176.0" stroke="#d9730d" stroke-width="1.8"/>
+<text x="347.0" y="276.6" fill="#d9730d" font-size="13" text-anchor="middle">retour par le même chemin</text>
+<text x="569.0" y="28.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">Élastique-</text>
+<text x="569.0" y="46.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">parfaitement plastique</text>
+<polygon points="634.0,235.0 624.0,239.2 624.0,230.8" fill="#222"/>
+<line x1="489.0" y1="235.0" x2="625.0" y2="235.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="489.0,70.0 493.2,80.0 484.8,80.0" fill="#222"/>
+<line x1="489.0" y1="235.0" x2="489.0" y2="79.0" stroke="#222" stroke-width="1.6"/>
+<text x="647.0" y="240.6" fill="#222" font-size="16" text-anchor="middle">ε</text>
+<text x="474.0" y="79.6" fill="#222" font-size="16" text-anchor="middle">σ</text>
+<path d="M489,235 L529,135 L619,135" fill="none" stroke="#1f5fbf" stroke-width="2.6"/>
+<polygon points="549.0,235.0 548.8,224.2 556.6,227.3" fill="#d9730d"/>
+<line x1="589.0" y1="135.0" x2="552.3" y2="226.6" stroke="#d9730d" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="489.0" y1="135.0" x2="529.0" y2="135.0" stroke="#888" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="470.0" y="140.2" fill="#2e7d32" font-size="15" text-anchor="middle">R<tspan dy="4.2" font-size="10.5">e</tspan><tspan dy="-4.2">&#8203;</tspan></text>
+<text x="569.0" y="276.6" fill="#d9730d" font-size="13" text-anchor="middle">déformation permanente</text>
+<text x="791.0" y="28.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">Élastique-plastique</text>
+<text x="791.0" y="46.9" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">avec écrouissage</text>
+<polygon points="856.0,235.0 846.0,239.2 846.0,230.8" fill="#222"/>
+<line x1="711.0" y1="235.0" x2="847.0" y2="235.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="711.0,70.0 715.2,80.0 706.8,80.0" fill="#222"/>
+<line x1="711.0" y1="235.0" x2="711.0" y2="79.0" stroke="#222" stroke-width="1.6"/>
+<text x="869.0" y="240.6" fill="#222" font-size="16" text-anchor="middle">ε</text>
+<text x="696.0" y="79.6" fill="#222" font-size="16" text-anchor="middle">σ</text>
+<path d="M711,235 L751,135 L841,95" fill="none" stroke="#1f5fbf" stroke-width="2.6"/>
+<polygon points="760.3,235.0 760.1,224.2 767.9,227.3" fill="#d9730d"/>
+<line x1="811.0" y1="108.3" x2="763.7" y2="226.6" stroke="#d9730d" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="711.0" y1="135.0" x2="751.0" y2="135.0" stroke="#888" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="692.0" y="140.2" fill="#2e7d32" font-size="15" text-anchor="middle">R<tspan dy="4.2" font-size="10.5">e</tspan><tspan dy="-4.2">&#8203;</tspan></text>
+<text x="791.0" y="276.6" fill="#d9730d" font-size="13" text-anchor="middle">déformation permanente</text></svg>
