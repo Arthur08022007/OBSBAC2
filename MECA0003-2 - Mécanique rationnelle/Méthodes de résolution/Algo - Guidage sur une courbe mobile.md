@@ -30,9 +30,9 @@ $$\frac{d^2\theta}{d\tau^2} = \sin\theta\,(n\cos\theta - 1)$$
 
 $r = a(1 + \cos\theta)$, $\theta$ depuis la verticale descendante. Avec les conditions initiales de l'énoncé, $C = 0$ et, pour $\tau = \Omega t/\sqrt2$, $\alpha^2 = g/(2a\Omega^2)$ :
 
-$$\left(\frac{d\theta}{d\tau}\right)^2 + V(\theta) = 0, \qquad V(\theta) = -(1 + \cos\theta)\sin^2\theta - 4\alpha^2\cos\theta$$
+$$\left(\frac{d\theta}{d\tau}\right)^2 + \mathcal V(\theta) = 0, \qquad \mathcal V(\theta) = -(1 + \cos\theta)\sin^2\theta - 4\alpha^2\cos\theta$$
 
-Les zones accessibles sont $V\le 0$. Deux extrema supplémentaires $\pm\theta^*$ existent seulement si $\alpha^2 < 1$.
+Les zones accessibles sont $\mathcal V\le 0$. Deux extrema supplémentaires $\pm\theta^*$ existent seulement si $\alpha^2 < 1$.
 
 ## Pièges
 

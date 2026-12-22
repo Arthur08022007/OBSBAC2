@@ -12,7 +12,7 @@ Solide à base circulaire qui bascule en roulant sans glisser sur un plan : chev
 5. **Éliminer $\dot x$** par le RSG :
    $$\frac m2\left(a^2 + d^2 - 2ad\cos\theta + \frac{J_C}{m}\right)\dot\theta^2 - mgd\cos\theta = E$$
 6. **Petites oscillations** : **dériver** l'intégrale première par rapport au temps, diviser par $\dot\theta$, puis linéariser ($\sin\theta\approx\theta$, $\cos\theta\approx 1$, termes en $\dot\theta^2$ négligés) :
-   $$\left[(a - d)^2 + \frac{J_C}{m}\right]\ddot\theta + gd\,\theta = 0, \qquad \mathcal T = 2\pi\sqrt{\frac{m(a - d)^2 + J_C}{mgd}}$$
+   $$\left[(a - d)^2 + \frac{J_C}{m}\right]\ddot\theta + gd\,\theta = 0, \qquad T = 2\pi\sqrt{\frac{m(a - d)^2 + J_C}{mgd}}$$
 7. **Validité du RSG** sur les petites oscillations : du Th. I, $T\approx m(d - a)\ddot\theta$ et $N\approx mg$. Remplacer $\ddot\theta$ par l'équation linéarisée : $\vert T\vert$ est maximal en $\theta_0$. Condition $\vert T\vert\le\mu N$ :
    $$\vert\theta_0\vert\le\mu\,\frac{m(a - d)^2 + J_C}{m(a - d)\,d}$$
 8. **Stabilité** : si $C$ est **au-dessus** du centre de l'arc, remplacer $d$ par $-d$. Le coefficient de $\theta$ devient négatif : la position verticale est **instable**.

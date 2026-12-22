@@ -7,7 +7,7 @@ Procédure pour un exercice de dynamique du solide, d'après [[2017 - Méthode d
 1. Préciser le système : forme, dimensions, masse, homogénéité. Exemple : « disque de rayon $R$, de masse $m$, d'épaisseur négligeable ».
 2. [[Centre d'inertie]] : sur les axes de symétrie ; sinon superposition ($m\mathbf c = m_1\mathbf c_1\pm m_2\mathbf c_2$), Guldin, ou intégrale $m\mathbf c = \int\mathbf s\,dm$.
 3. [[Tenseur d'inertie]] dans les axes principaux (éléments de symétrie), en $C$ ou au point fixe $O$ : $\mathbf J_C = \mathrm{diag}(J_1, J_2, J_3)$.
-4. Changer de point avec le théorème C ($\mathbf J_O = \mathbf J_C + m(c^2\mathbf I - \mathbf c\mathbf c)$) ou le transport ($J_O = J_C + md^2$). Moment autour d'une droite : $\mathbf e\cdot\mathbf J\cdot\mathbf e$.
+4. Changer de point avec le théorème C ($\mathbf J_O = m(\Vert\mathbf c\Vert^2\mathbf I - \mathbf c\mathbf c) + \mathbf J_C$) ou le transport ($J_{d'} = m\ell^2 + J_d$). Moment autour d'une droite : $\mathbf e\cdot\mathbf J\cdot\mathbf e$.
 5. Cas particuliers : solide rectiligne (un seul moment à calculer), solide plan ($J_z = J_x + J_y$).
 
 Intégrer en coordonnées cylindriques, même pour une sphère.
@@ -24,10 +24,10 @@ Intégrer en coordonnées cylindriques, même pour une sphère.
 
 ```
 Conservation de l'énergie ?
-├── oui → Méthode 1 : Th. III en O (T + V = E), puis Th. I pour les réactions
+├── oui → Méthode 1 : Th. III en O (T_O + 𝒱 = E), puis Th. I pour les réactions
 └── non → Méthode 2 : Th. I en O + Th. II en O ou en C
           Roulement sans glissement ?
-          ├── oui → v_K = 0, puis vérifier |T| ≤ µ|N|
+          ├── oui → v_K = 0, puis vérifier |T| ≤ µs|N|
           └── non → T = −µ|N| v_K/|v_K|, puis vérifier |v_K| ≠ 0
 ```
 

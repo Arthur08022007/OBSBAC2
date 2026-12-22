@@ -10,9 +10,9 @@ Point qui glisse sur un cercle, une cardioïde, une glissière fixe. Sorti en ja
 4. **Intégrale première** : multiplier par $\dot{\mathbf s}$. Les réactions sont perpendiculaires à la vitesse :
    $$\frac12 m\Vert\dot{\mathbf s}\Vert^2 - m\mathbf g\cdot\mathbf s = E$$
    C'est la conservation de l'énergie. La justifier : poids conservatif, réactions sans puissance.
-5. **Exprimer en polaires** : $\mathbf s = r(\theta)\,\mathbf e_r$, $\dot{\mathbf s} = \dot r\,\mathbf e_r + r\dot\theta\,\mathbf e_\theta$, et éliminer $r$ par l'équation de la courbe. On obtient $f(\theta)\dot\theta^2 + V(\theta) = C$.
+5. **Exprimer en polaires** : $\mathbf s = r(\theta)\,\mathbf e_r$, $\dot{\mathbf s} = \dot r\,\mathbf e_r + r\dot\theta\,\mathbf e_\theta$, et éliminer $r$ par l'équation de la courbe. On obtient $f(\theta)\dot\theta^2 + \mathcal V(\theta) = C$.
 6. **Constante** avec les conditions initiales.
-7. **Diagramme de potentiel** de $V(\theta)$ pour discuter le mouvement (zones accessibles, retournements, équilibres). Voir [[Diagramme de potentiel]].
+7. **Diagramme de potentiel** de $\mathcal V(\theta)$ pour discuter le mouvement (zones accessibles, retournements, équilibres). Voir [[Diagramme de potentiel]].
 8. **Si on demande la réaction** : projeter Newton sur la normale ($\mathbf e_r$ pour un cercle), et y remplacer $\dot\theta^2$ par l'intégrale première. On obtient $R_\nu(\theta)$.
 9. **Liaison unilatérale** (le point est posé sur la courbe) : il faut $R_\nu\ge 0$ dans le bon sens. Le point **décolle** quand $R_\nu$ s'annule.
 

@@ -13,15 +13,15 @@ Le type de Q2 le plus fréquent : point sur un paraboloïde (janvier 2024), un c
    Variante : multiplier par $\mathbf s\,\wedge$ puis par $\mathbf e_z$. Interprétation : $h = (\mathbf s\wedge\dot{\mathbf s})\cdot\mathbf e_z$.
 5. **Conditions initiales** : vitesse horizontale, donc $\dot z_0 = 0$ et, par l'équation de la surface, $\dot r_0 = 0$. Donc $r_0\dot\theta_0 = v_0$ et $h = r_0v_0$.
 6. **Réduire à une variable** : éliminer $z$ (et $\dot z$) par l'équation de la surface, et $\dot\theta$ par $h$. On obtient
-   $$\dot r^2\,f(r) + V(r) = C, \qquad f(r) > 0$$
-7. **Diagramme de potentiel** de $V(r)$ : limites en $0$ et $+\infty$, zéro de $V'$ (un minimum $r^*$).
-   - $C = V(r^*)$ : trajectoire **circulaire** horizontale à vitesse constante.
-   - $C > V(r^*)$ : le point **oscille entre deux plans horizontaux** $r_1 < r < r_2$ en tournant autour de l'axe.
-8. **Question « monte » ou « ne descend pas »** : $r_0$ est un point de réflexion ($\dot r_0 = 0$). Il est le rebroussement **bas** $r_1$ si $V'(r_0) < 0$, le **haut** $r_2$ si $V'(r_0) > 0$. Traduire en condition sur $v_0$.
+   $$\dot r^2\,f(r) + \mathcal V(r) = C, \qquad f(r) > 0$$
+7. **Diagramme de potentiel** de $\mathcal V(r)$ : limites en $0$ et $+\infty$, zéro de $\mathcal V'$ (un minimum $r^*$).
+   - $C = \mathcal V(r^*)$ : trajectoire **circulaire** horizontale à vitesse constante.
+   - $C > \mathcal V(r^*)$ : le point **oscille entre deux plans horizontaux** $r_1 < r < r_2$ en tournant autour de l'axe.
+8. **Question « monte » ou « ne descend pas »** : $r_0$ est un point de réflexion ($\dot r_0 = 0$). Il est le rebroussement **bas** $r_1$ si $\mathcal V'(r_0) < 0$, le **haut** $r_2$ si $\mathcal V'(r_0) > 0$. Traduire en condition sur $v_0$.
 
 ## Résultats des trois examens
 
-| Surface | $V(r)$ (à une constante près) | Résultat |
+| Surface | $\mathcal V(r)$ (à une constante près) | Résultat |
 | --- | --- | --- |
 | Paraboloïde $z = r^2/p$ (janvier 2024) | $\dfrac{pz_0v_0^2}{r^2} + \dfrac{2gr^2}{p}$, avec $f = 1 + 4r^2/p^2$ | monte au-dessus de $z_0$ si $v_0^2 > 2gz_0$ |
 | Cône $z = kr$ (août 2024) | $\dfrac{z_0^2v_0^2}{k^2r^2} + 2gkr$, avec $f = 1 + k^2$ | ne descend jamais sous $z_0$ si $v_0^2\ge gz_0$ |

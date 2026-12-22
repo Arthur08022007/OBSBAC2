@@ -33,13 +33,13 @@ Roue de rayon $a$ à $\Omega$ constant, nacelle de masse $m$, $C$ à $\ell$ du p
 
 $$(J_C + m\ell^2)\ddot\theta + m\ell g\sin\theta = m\ell a\Omega^2\sin(\Omega t - \theta)$$
 
-Roue fixe : pendule composé, $\mathcal T = 2\pi\sqrt{\dfrac{\ell}{g}\left(1 + \dfrac{J_C}{m\ell^2}\right)}$, plus long que le pendule simple car une partie de l'énergie va dans la rotation autour de $C$.
+Roue fixe : pendule composé, $T = 2\pi\sqrt{\dfrac{\ell}{g}\left(1 + \dfrac{J_C}{m\ell^2}\right)}$, plus long que le pendule simple car une partie de l'énergie va dans la rotation autour de $C$.
 
 ## Exemple : nacelle sous un câble accéléré (TP 11)
 
 Point d'attache d'accélération constante $a$, $C$ à la distance $h$ du point d'attache. Équilibre relatif : $a\cos\theta^* + g\sin\theta^* = 0$, soit $\theta^* = -\arctan(a/g)$ (la nacelle penche vers l'arrière). Petites oscillations autour de $\theta^*$, marginalement stables :
 
-$$\mathcal T = 2\pi\sqrt{\frac{J_C + mh^2}{mh\sqrt{a^2 + g^2}}}$$
+$$T = 2\pi\sqrt{\frac{J_C + mh^2}{mh\sqrt{a^2 + g^2}}}$$
 
 C'est un pendule composé dans la pesanteur apparente $\sqrt{a^2 + g^2}$ du repère du câble.
 

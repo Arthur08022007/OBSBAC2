@@ -4,8 +4,8 @@ La Q1 de l'examen est une question de théorie. Les synthèses de 2018 et les ti
 
 | Question | Note | À savoir |
 | --- | --- | --- |
-| Force conservative : définition, puissance, travail | [[Forces conservatives]] | $\mathbf F = -\nabla V$, démontrer $\mathcal P = -dV/dt$, travail indépendant du chemin |
-| Orbite géostationnaire | [[Lois de Kepler et orbites]] | définition, $R = \sqrt[3]{GM\mathcal T^2/4\pi^2}$, jour sidéral, 35 800 km |
+| Force conservative : définition, puissance, travail | [[Forces conservatives]] | $\mathbf F = -\nabla \mathcal V$, démontrer $\mathcal P = -d\mathcal V/dt$, travail indépendant du chemin |
+| Orbite géostationnaire | [[Lois de Kepler et orbites]] | définition, $R = \sqrt[3]{GMT^2/4\pi^2}$, jour sidéral, 35 800 km |
 | Orbite de transfert de Hohmann | [[Lois de Kepler et orbites]] | demi-ellipse tangente aux deux cercles |
 | Toupie forte | [[Toupie]] | définition mot pour mot |
 | Précession gyroscopique | [[Gyroscope et précession gyroscopique]] | définition et $\mathbf C = \Gamma\dot\varphi\,\mathbf e_z\wedge\dot\psi\,\mathbf e$ |
@@ -18,6 +18,8 @@ La Q1 de l'examen est une question de théorie. Les synthèses de 2018 et les ti
 | Toupie : $\mathbf J_O$, $\boldsymbol\omega$, angles d'Euler, $T_O$ | [[Toupie]] | les quatre sous-questions |
 | Intégrales premières de la toupie, conservation du spin | [[Toupie]] | démonstration de $\mathbf e\cdot\mathbf H_O = \text{cte}$ |
 | Angles d'Euler | [[Angles d'Euler]] | définitions et vecteur de Poisson |
+| Forces de cohésion d'un solide : résultante, moment, puissance | [[Théorèmes généraux du solide]] | puissance nulle car $\Vert\mathbf s_j - \mathbf s_i\Vert$ est constante |
+| Lien entre $\mathbf H_C$ et $\mathbf J_C$ | [[Théorème C]] | démonstration avec $\dot{\boldsymbol\sigma} = \boldsymbol\omega\wedge\boldsymbol\sigma$ |
 | Équilibrage statique et dynamique | [[Équilibrage des systèmes tournants]] | les deux définitions, $J_{xz} = J_{yz} = 0$ |
 | Un axe de révolution est principal d'inertie | [[Tenseur d'inertie]] | argument de symétrie sur $J_{xz}$, $J_{yz}$ |
 | Position du centre d'inertie, Guldin, superposition | [[Centre d'inertie]] | énoncés des deux théorèmes |
@@ -31,4 +33,4 @@ La Q1 de l'examen est une question de théorie. Les synthèses de 2018 et les ti
 
 - Les définitions des synthèses sont celles du livre du cours : les apprendre telles quelles (toupie forte, précession gyroscopique, centre de percussion, équilibrage).
 - Une démonstration commence par poser les hypothèses (axes, point fixe ou centre d'inertie, forces) avant le calcul.
-- Les synthèses de 2017 renvoient aux pages du livre de référence : boule de bowling p. 278-281, Euler-Poinsot p. 281-285, toupie p. 285-295, gyroscope p. 303-307.
+- Pages du livre 2025 (voir [[MR_TM_New.pdf]]) : boule de bowling p. 279, équations d'Euler p. 282, Euler-Poinsot p. 284, angles d'Euler p. 288, toupie p. 293, gyroscope p. 305, équilibrage p. 311.

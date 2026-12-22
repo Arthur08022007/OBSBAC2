@@ -34,6 +34,13 @@
         "a": 1,
         "rgb": 16753152
       }
+    },
+    {
+      "query": "path:\"MECA0001-2 - Mécanique des matériaux\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16449791
+      }
     }
   ],
   "collapse-display": false,
@@ -46,6 +53,6 @@
   "repelStrength": 9.89478027645967,
   "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 0.3633795614772706,
+  "scale": 0.9926712261418815,
   "close": true
 }
