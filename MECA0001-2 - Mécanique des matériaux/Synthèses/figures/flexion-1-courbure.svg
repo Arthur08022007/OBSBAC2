@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Helvetica, Arial, sans-serif"><title>Hypothèse de Bernoulli et courbure</title><rect width="800" height="440" rx="8" fill="#fff"/>
+<text x="170.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Avant : tronçon droit</text>
+<text x="570.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Après : les sections tournent, restent planes</text>
+<line x1="340.0" y1="15.0" x2="340.0" y2="425.0" stroke="#ddd" stroke-width="1"/>
+<rect x="101.8" y="237.0" width="136.5" height="110.0" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<line x1="76.8" y1="292.0" x2="263.2" y2="292.0" stroke="#2e7d32" stroke-width="1.1" stroke-dasharray="8 3 2 3"/>
+<line x1="101.8" y1="322.0" x2="238.2" y2="322.0" stroke="#1f5fbf" stroke-width="2"/>
+<polygon points="238.2,221.0 228.2,225.2 228.2,216.8" fill="#888"/>
+<line x1="170.0" y1="221.0" x2="229.2" y2="221.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="101.8,221.0 111.8,216.8 111.8,225.2" fill="#888"/>
+<line x1="170.0" y1="221.0" x2="110.8" y2="221.0" stroke="#888" stroke-width="1.3"/>
+<text x="170.0" y="210.6" fill="#888" font-size="16" text-anchor="middle">dx</text>
+<polygon points="252.2,322.0 249.4,315.2 255.1,315.2" fill="#d9730d"/>
+<line x1="252.2" y1="307.0" x2="252.2" y2="316.2" stroke="#d9730d" stroke-width="1.3"/>
+<polygon points="252.2,292.0 255.1,298.8 249.4,298.8" fill="#d9730d"/>
+<line x1="252.2" y1="307.0" x2="252.2" y2="297.8" stroke="#d9730d" stroke-width="1.3"/>
+<text x="267.2" y="312.6" fill="#d9730d" font-size="16" text-anchor="middle">y</text>
+<text x="170.0" y="375.6" fill="#888" font-size="13" text-anchor="middle">toutes les fibres ont la longueur dx</text>
+<path d="M518.8,229.4 A175.0,175.0 0 0 0 621.2,229.4 L653.3,334.5 A285.0,285.0 0 0 1 486.7,334.5 Z" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<path d="M518.8,229.4 A175.0,175.0 0 0 0 621.2,229.4" fill="none" stroke="#c62828" stroke-width="3" />
+<path d="M486.7,334.5 A285.0,285.0 0 0 0 653.3,334.5" fill="none" stroke="#1f5fbf" stroke-width="3" />
+<path d="M502.8,282.0 A230,230 0 0 0 637.2,282.0" fill="none" stroke="#2e7d32" stroke-width="1.8" stroke-dasharray="8 3 2 3"/>
+<path d="M494.0,310.6 A260,260 0 0 0 646.0,310.6" fill="none" stroke="#1f5fbf" stroke-width="2" />
+<line x1="570.0" y1="62.0" x2="518.8" y2="229.4" stroke="#888" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="570.0" y1="62.0" x2="621.2" y2="229.4" stroke="#888" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="570.0" cy="62.0" r="4.5" fill="#222" stroke="#fff" stroke-width="1"/>
+<text x="586.0" y="63.6" fill="#222" font-size="16" text-anchor="middle">O</text>
+<polygon points="570.0,292.0 565.8,282.0 574.2,282.0" fill="#d9730d"/>
+<line x1="570.0" y1="62.0" x2="570.0" y2="283.0" stroke="#d9730d" stroke-width="1.5"/>
+<text x="584.0" y="156.3" fill="#d9730d" font-size="18" text-anchor="middle">ρ</text>
+<path d="M552.5,119.4 A60,60 0 0 0 587.5,119.4" fill="none" stroke="#888" stroke-width="1.4" />
+<text x="536.0" y="139.2" fill="#888" font-size="15" text-anchor="middle">dθ</text>
+<text x="635.2" y="232.3" fill="#c62828" font-size="14" text-anchor="start">comprimée (raccourcie)</text>
+<text x="651.2" y="286.9" fill="#2e7d32" font-size="14" text-anchor="start">fibre neutre : ρ dθ = dx</text>
+<text x="660.0" y="315.5" fill="#1f5fbf" font-size="14" text-anchor="start">à y : (ρ + y) dθ</text>
+<text x="667.3" y="341.4" fill="#1f5fbf" font-size="14" text-anchor="start">tendue (allongée)</text>
+<text x="570.0" y="400.6" fill="#222" font-size="16" text-anchor="middle">ε(y) = [(ρ + y) dθ − ρ dθ] / (ρ dθ) = y/ρ</text>
+<text x="570.0" y="424.6" fill="#888" font-size="13" text-anchor="middle">y compté vers les fibres tendues</text></svg>

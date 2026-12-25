@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="340" viewBox="0 0 740 340" font-family="Helvetica, Arial, sans-serif"><title>Moment statique</title><rect width="740" height="340" rx="8" fill="#fff"/>
+<text x="185.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Définition</text>
+<text x="555.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Portion d’aire</text>
+<line x1="370.0" y1="15.0" x2="370.0" y2="325.0" stroke="#ddd" stroke-width="1"/>
+<path d="M120,150 C130,80 215,62 270,90 C325,118 325,190 275,222 C225,254 110,235 120,150 Z" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<polygon points="345.0,270.0 335.0,274.2 335.0,265.8" fill="#222"/>
+<line x1="60.0" y1="270.0" x2="336.0" y2="270.0" stroke="#222" stroke-width="1.6"/>
+<polygon points="60.0,55.0 64.2,65.0 55.8,65.0" fill="#222"/>
+<line x1="60.0" y1="270.0" x2="60.0" y2="64.0" stroke="#222" stroke-width="1.6"/>
+<text x="350.0" y="293.2" fill="#222" font-size="15" text-anchor="middle">x</text>
+<text x="44.0" y="63.2" fill="#222" font-size="15" text-anchor="middle">y</text>
+<text x="48.0" y="289.2" fill="#222" font-size="15" text-anchor="middle">O</text>
+<rect x="253.0" y="118.0" width="14.0" height="14.0" fill="#d9730d" stroke="#222" stroke-width="1.2" />
+<text x="285.0" y="130.6" fill="#d9730d" font-size="16" text-anchor="middle">dA</text>
+<line x1="260.0" y1="132.0" x2="260.0" y2="270.0" stroke="#d9730d" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="253.0" y1="125.0" x2="60.0" y2="125.0" stroke="#d9730d" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="271.0" y="251.6" fill="#d9730d" font-size="16" text-anchor="middle">y</text>
+<text x="90.0" y="117.6" fill="#d9730d" font-size="16" text-anchor="middle">x</text>
+<circle cx="215.0" cy="158.0" r="4.5" fill="#c62828" stroke="#fff" stroke-width="1"/>
+<text x="215.0" y="183.6" fill="#c62828" font-size="16" text-anchor="middle">G</text>
+<text x="185.0" y="321.6" fill="#222" font-size="16" text-anchor="middle">S<tspan dy="4.2" font-size="11.2">x</tspan><tspan dy="-4.2">&#8203;</tspan> = ∫ y dA     S<tspan dy="4.2" font-size="11.2">y</tspan><tspan dy="-4.2">&#8203;</tspan> = ∫ x dA</text>
+<polygon points="455.0,65.0 585.0,65.0 585.0,93.0 531.0,93.0 531.0,237.0 585.0,237.0 585.0,265.0 455.0,265.0 455.0,237.0 509.0,237.0 509.0,93.0 455.0,93.0" fill="#eef2f7" stroke="#222" stroke-width="2"/>
+<polygon points="455.0,65.0 585.0,65.0 585.0,93.0 531.0,93.0 531.0,115.0 509.0,115.0 509.0,93.0 455.0,93.0" fill="#f9dcc2" stroke="#d9730d" stroke-width="2"/>
+<line x1="430.0" y1="165.0" x2="640.0" y2="165.0" stroke="#888" stroke-width="1.1" stroke-dasharray="8 3 2 3"/>
+<text x="652.0" y="170.2" fill="#222" font-size="15" text-anchor="middle">x</text>
+<circle cx="520.0" cy="165.0" r="4.5" fill="#c62828" stroke="#fff" stroke-width="1"/>
+<text x="536.0" y="186.6" fill="#c62828" font-size="16" text-anchor="middle">G</text>
+<circle cx="520.0" cy="88.1" r="4.5" fill="#d9730d" stroke="#fff" stroke-width="1"/>
+<line x1="520.0" y1="88.1" x2="622.0" y2="88.1" stroke="#d9730d" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="612.0,88.1 616.2,98.1 607.8,98.1" fill="#d9730d"/>
+<line x1="612.0" y1="126.6" x2="612.0" y2="97.1" stroke="#d9730d" stroke-width="1.3"/>
+<polygon points="612.0,165.0 607.8,155.0 616.2,155.0" fill="#d9730d"/>
+<line x1="612.0" y1="126.6" x2="612.0" y2="156.0" stroke="#d9730d" stroke-width="1.3"/>
+<text x="628.0" y="130.9" fill="#d9730d" font-size="17" text-anchor="middle">d</text>
+<text x="640.0" y="67.2" fill="#d9730d" font-size="15" text-anchor="middle">A<tspan dy="3.9" font-size="10.5">portion</tspan><tspan dy="-3.9">&#8203;</tspan></text>
+<text x="555.0" y="297.6" fill="#d9730d" font-size="16" text-anchor="middle">S = A<tspan dy="4.2" font-size="11.2">portion</tspan><tspan dy="-4.2">&#8203;</tspan> × d</text>
+<text x="555.0" y="320.6" fill="#888" font-size="13" text-anchor="middle">section entière : S = 0 (l’axe passe par G)</text></svg>

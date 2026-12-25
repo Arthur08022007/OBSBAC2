@@ -16,6 +16,8 @@ $$\theta = \frac{M_t}{GI_t} \qquad \psi = \frac{M_tL}{GI_t}$$
 
 Hypothèses (section circulaire) : chaque section tourne autour de son centre et reste plane ; les rayons restent droits ; l'angle entre deux rayons ne change pas.
 
+![[torsion-1-definition.svg|680]]
+
 ## Tableau récapitulatif
 
 | Section | $\tau_{max}$ | $I_t$ |
@@ -27,6 +29,8 @@ Hypothèses (section circulaire) : chaque section tourne autour de son centre et
 | **Ouverte à parois minces** | $\tau_{max} = G\theta\,b_{max}$ | $k\sum\dfrac{h_ib_i^3}{3}$ |
 | **Fermée à paroi mince (Bredt)** | $\tau = \dfrac{M_t}{2Se}$ (max là où $e$ est min) | $\dfrac{4S^2}{\oint ds/e}$ ; si $e$ est constant : $\dfrac{4S^2e}{L}$ |
 
+![[torsion-2-circulaires.svg|700]]
+
 Coefficients du rectangle :
 
 | $h/b$ | 1 | 1,5 | 2 | 3 | 4 | $\infty$ |
@@ -34,13 +38,21 @@ Coefficients du rectangle :
 | $\alpha$ | 0,208 | 0,231 | 0,246 | 0,267 | 0,282 | 0,333 |
 | $c_1$ | 0,141 | 0,196 | 0,229 | 0,263 | 0,281 | 0,333 |
 
+![[torsion-3-rectangle.svg|680]]
+
+*La zone rouge donne l'intensité de $\tau$ le long de chaque bord : maximale au milieu des grands côtés, nulle dans les coins.*
+
 Coefficient $k$ des congés : $k = 1$ pour une cornière ou un tube ; $1{,}1$ pour un U ou un T ; $1{,}25$ pour un double-té (I, H).
 
 Formule de Bredt : $S$ est l'aire **intérieure à la ligne moyenne** (à mi-épaisseur), $L$ la longueur de cette ligne. Le **flux** $q = \tau e = M_t/(2S)$ est constant le long du tube.
 
+![[torsion-4-bredt.svg|680]]
+
 ## Ouvert ou fermé ?
 
 Une section **fermée** est beaucoup plus raide et résistante en torsion qu'une section ouverte de même aire : le tube fendu ne vaut presque rien (TP09, ex. 32, cas 5). Dans une section circulaire pleine, la matière du centre est mal utilisée ($\tau = 0$). Rectangle : $\tau = 0$ au centre et dans les coins (« zones mortes », analogie hydrodynamique).
+
+![[torsion-5-ouvert-ferme.svg|700]]
 
 ## Méthode
 
@@ -52,6 +64,12 @@ Une section **fermée** est beaucoup plus raide et résistante en torsion qu'une
 ## Exemples résolus
 
 - [[TP09_Torsion.pdf]] : ex. 32 (comparaison à aire égale : plein, creux, rectangle, carré, tube fendu), ex. 100 et 245.
+
+![[torsion-6-tp09-ex32.svg|700]]
+
+![[torsion-7-tp09-ex245.svg|700]]
+
+*Ex. 245 : la partie fendue ne fait que 40 % de la longueur, mais donne plus de 99 % de la rotation.*
 
 ## Où relire
 

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390" viewBox="0 0 840 390" font-family="Helvetica, Arial, sans-serif"><title>Torsion d’un rectangle</title><rect width="840" height="390" rx="8" fill="#fff"/>
+<text x="210.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Répartition de τ (h/b = 2)</text>
+<line x1="420.0" y1="15.0" x2="420.0" y2="375.0" stroke="#ddd" stroke-width="1"/>
+<polygon points="265.0,85.0 273.4,88.7 279.1,92.3 283.5,96.0 287.3,99.7 290.5,103.3 293.3,107.0 295.7,110.7 297.9,114.3 299.8,118.0 301.5,121.7 303.0,125.3 304.3,129.0 305.5,132.7 306.5,136.3 307.5,140.0 308.3,143.7 309.1,147.3 309.7,151.0 310.3,154.7 310.8,158.3 311.3,162.0 311.6,165.7 312.0,169.3 312.3,173.0 312.5,176.7 312.7,180.3 312.8,184.0 312.9,187.7 313.0,191.3 313.0,195.0 313.0,198.7 312.9,202.3 312.8,206.0 312.7,209.7 312.5,213.3 312.3,217.0 312.0,220.7 311.6,224.3 311.3,228.0 310.8,231.7 310.3,235.3 309.7,239.0 309.1,242.7 308.3,246.3 307.5,250.0 306.5,253.7 305.5,257.3 304.3,261.0 303.0,264.7 301.5,268.3 299.8,272.0 297.9,275.7 295.7,279.3 293.3,283.0 290.5,286.7 287.3,290.3 283.5,294.0 279.1,297.7 273.4,301.3 265.0,305.0" fill="#f9dede" stroke="#c62828" stroke-width="1.4"/>
+<polygon points="155.0,305.0 156.8,310.1 158.7,313.7 160.5,316.7 162.3,319.3 164.2,321.7 166.0,323.8 167.8,325.7 169.7,327.5 171.5,329.1 173.3,330.6 175.2,332.0 177.0,333.3 178.8,334.5 180.7,335.6 182.5,336.6 184.3,337.5 186.2,338.3 188.0,339.1 189.8,339.8 191.7,340.4 193.5,341.0 195.3,341.5 197.2,342.0 199.0,342.3 200.8,342.7 202.7,342.9 204.5,343.1 206.3,343.3 208.2,343.3 210.0,343.4 211.8,343.3 213.7,343.3 215.5,343.1 217.3,342.9 219.2,342.7 221.0,342.3 222.8,342.0 224.7,341.5 226.5,341.0 228.3,340.4 230.2,339.8 232.0,339.1 233.8,338.3 235.7,337.5 237.5,336.6 239.3,335.6 241.2,334.5 243.0,333.3 244.8,332.0 246.7,330.6 248.5,329.1 250.3,327.5 252.2,325.7 254.0,323.8 255.8,321.7 257.7,319.3 259.5,316.7 261.3,313.7 263.2,310.1 265.0,305.0" fill="#f9dede" stroke="#c62828" stroke-width="1.4"/>
+<polygon points="155.0,85.0 146.6,88.7 140.9,92.3 136.5,96.0 132.7,99.7 129.5,103.3 126.7,107.0 124.3,110.7 122.1,114.3 120.2,118.0 118.5,121.7 117.0,125.3 115.7,129.0 114.5,132.7 113.5,136.3 112.5,140.0 111.7,143.7 110.9,147.3 110.3,151.0 109.7,154.7 109.2,158.3 108.7,162.0 108.4,165.7 108.0,169.3 107.7,173.0 107.5,176.7 107.3,180.3 107.2,184.0 107.1,187.7 107.0,191.3 107.0,195.0 107.0,198.7 107.1,202.3 107.2,206.0 107.3,209.7 107.5,213.3 107.7,217.0 108.0,220.7 108.4,224.3 108.7,228.0 109.2,231.7 109.7,235.3 110.3,239.0 110.9,242.7 111.7,246.3 112.5,250.0 113.5,253.7 114.5,257.3 115.7,261.0 117.0,264.7 118.5,268.3 120.2,272.0 122.1,275.7 124.3,279.3 126.7,283.0 129.5,286.7 132.7,290.3 136.5,294.0 140.9,297.7 146.6,301.3 155.0,305.0" fill="#f9dede" stroke="#c62828" stroke-width="1.4"/>
+<polygon points="155.0,85.0 156.8,79.9 158.7,76.3 160.5,73.3 162.3,70.7 164.2,68.3 166.0,66.2 167.8,64.3 169.7,62.5 171.5,60.9 173.3,59.4 175.2,58.0 177.0,56.7 178.8,55.5 180.7,54.4 182.5,53.4 184.3,52.5 186.2,51.7 188.0,50.9 189.8,50.2 191.7,49.6 193.5,49.0 195.3,48.5 197.2,48.0 199.0,47.7 200.8,47.3 202.7,47.1 204.5,46.9 206.3,46.7 208.2,46.7 210.0,46.6 211.8,46.7 213.7,46.7 215.5,46.9 217.3,47.1 219.2,47.3 221.0,47.7 222.8,48.0 224.7,48.5 226.5,49.0 228.3,49.6 230.2,50.2 232.0,50.9 233.8,51.7 235.7,52.5 237.5,53.4 239.3,54.4 241.2,55.5 243.0,56.7 244.8,58.0 246.7,59.4 248.5,60.9 250.3,62.5 252.2,64.3 254.0,66.2 255.8,68.3 257.7,70.7 259.5,73.3 261.3,76.3 263.2,79.9 265.0,85.0" fill="#f9dede" stroke="#c62828" stroke-width="1.4"/>
+<rect x="155.0" y="85.0" width="110.0" height="220.0" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<line x1="90.0" y1="195.0" x2="330.0" y2="195.0" stroke="#888" stroke-width="1.1" stroke-dasharray="8 3 2 3"/>
+<line x1="210.0" y1="45.0" x2="210.0" y2="345.0" stroke="#888" stroke-width="1.1" stroke-dasharray="8 3 2 3"/>
+<polygon points="224.0,208.3 221.5,202.3 226.5,202.3" fill="#c62828"/>
+<line x1="224.0" y1="195.0" x2="224.0" y2="203.3" stroke="#c62828" stroke-width="1.5"/>
+<polygon points="238.0,221.6 233.8,211.6 242.2,211.6" fill="#c62828"/>
+<line x1="238.0" y1="195.0" x2="238.0" y2="212.6" stroke="#c62828" stroke-width="1.5"/>
+<polygon points="251.0,233.9 246.8,223.9 255.2,223.9" fill="#c62828"/>
+<line x1="251.0" y1="195.0" x2="251.0" y2="224.9" stroke="#c62828" stroke-width="1.5"/>
+<polygon points="278.0,143.7 273.8,133.7 282.2,133.7" fill="#c62828"/>
+<line x1="278.0" y1="114.3" x2="278.0" y2="134.7" stroke="#c62828" stroke-width="2"/>
+<polygon points="278.0,213.0 273.8,203.0 282.2,203.0" fill="#c62828"/>
+<line x1="278.0" y1="177.0" x2="278.0" y2="204.0" stroke="#c62828" stroke-width="2"/>
+<polygon points="278.0,275.7 273.8,265.7 282.2,265.7" fill="#c62828"/>
+<line x1="278.0" y1="246.3" x2="278.0" y2="266.7" stroke="#c62828" stroke-width="2"/>
+<polygon points="195.6,318.0 205.6,313.8 205.6,322.2" fill="#c62828"/>
+<line x1="224.4" y1="318.0" x2="204.6" y2="318.0" stroke="#c62828" stroke-width="2"/>
+<polygon points="196.0,181.7 198.5,187.7 193.5,187.7" fill="#c62828"/>
+<line x1="196.0" y1="195.0" x2="196.0" y2="186.7" stroke="#c62828" stroke-width="1.5"/>
+<polygon points="182.0,168.4 186.2,178.4 177.8,178.4" fill="#c62828"/>
+<line x1="182.0" y1="195.0" x2="182.0" y2="177.4" stroke="#c62828" stroke-width="1.5"/>
+<polygon points="169.0,156.1 173.2,166.1 164.8,166.1" fill="#c62828"/>
+<line x1="169.0" y1="195.0" x2="169.0" y2="165.1" stroke="#c62828" stroke-width="1.5"/>
+<polygon points="142.0,114.3 146.2,124.3 137.8,124.3" fill="#c62828"/>
+<line x1="142.0" y1="143.7" x2="142.0" y2="123.3" stroke="#c62828" stroke-width="2"/>
+<polygon points="142.0,177.0 146.2,187.0 137.8,187.0" fill="#c62828"/>
+<line x1="142.0" y1="213.0" x2="142.0" y2="186.0" stroke="#c62828" stroke-width="2"/>
+<polygon points="142.0,246.3 146.2,256.3 137.8,256.3" fill="#c62828"/>
+<line x1="142.0" y1="275.7" x2="142.0" y2="255.3" stroke="#c62828" stroke-width="2"/>
+<polygon points="224.4,72.0 214.4,76.2 214.4,67.8" fill="#c62828"/>
+<line x1="195.6" y1="72.0" x2="215.4" y2="72.0" stroke="#c62828" stroke-width="2"/>
+<circle cx="155.0" cy="85.0" r="5" fill="#2e7d32" stroke="#fff" stroke-width="1"/>
+<circle cx="155.0" cy="305.0" r="5" fill="#2e7d32" stroke="#fff" stroke-width="1"/>
+<circle cx="265.0" cy="85.0" r="5" fill="#2e7d32" stroke="#fff" stroke-width="1"/>
+<circle cx="265.0" cy="305.0" r="5" fill="#2e7d32" stroke="#fff" stroke-width="1"/>
+<circle cx="210.0" cy="195.0" r="5" fill="#2e7d32" stroke="#fff" stroke-width="1"/>
+<text x="325.0" y="186.9" fill="#c62828" font-size="17" text-anchor="start">τ<tspan dy="4.4" font-size="11.9">max</tspan><tspan dy="-4.4">&#8203;</tspan></text>
+<text x="281.0" y="79.9" fill="#2e7d32" font-size="14" text-anchor="start">τ = 0 (coins)</text>
+<text x="183.0" y="216.6" fill="#2e7d32" font-size="13" text-anchor="middle">τ = 0</text>
+<polygon points="85.0,305.0 80.8,295.0 89.2,295.0" fill="#888"/>
+<line x1="85.0" y1="195.0" x2="85.0" y2="296.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="85.0,85.0 89.2,95.0 80.8,95.0" fill="#888"/>
+<line x1="85.0" y1="195.0" x2="85.0" y2="94.0" stroke="#888" stroke-width="1.3"/>
+<text x="69.0" y="186.9" fill="#888" font-size="17" text-anchor="middle">h</text>
+<polygon points="265.0,363.0 255.0,367.2 255.0,358.8" fill="#888"/>
+<line x1="210.0" y1="363.0" x2="256.0" y2="363.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="155.0,363.0 165.0,358.8 165.0,367.2" fill="#888"/>
+<line x1="210.0" y1="363.0" x2="164.0" y2="363.0" stroke="#888" stroke-width="1.3"/>
+<text x="196.0" y="382.9" fill="#888" font-size="17" text-anchor="middle">b</text>
+<text x="630.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Du rectangle au rectangle mince</text>
+<text x="630.0" y="72.0" fill="#222" font-size="17" text-anchor="middle">τ<tspan dy="4.4" font-size="11.9">max</tspan><tspan dy="-4.4">&#8203;</tspan> = M<tspan dy="4.4" font-size="11.9">t</tspan><tspan dy="-4.4">&#8203;</tspan>/(α h b²)     I<tspan dy="4.4" font-size="11.9">t</tspan><tspan dy="-4.4">&#8203;</tspan> = c<tspan dy="4.4" font-size="11.9">1</tspan><tspan dy="-4.4">&#8203;</tspan> h b³</text>
+<text x="630.0" y="98.5" fill="#888" font-size="13" text-anchor="middle">au milieu des grands côtés, les plus proches du centre</text>
+<line x1="440.0" y1="116.0" x2="820.0" y2="116.0" stroke="#ddd" stroke-width="1"/>
+<text x="630.0" y="145.6" fill="#222" font-size="16" text-anchor="middle">h/b → ∞ :  α = c<tspan dy="4.2" font-size="11.2">1</tspan><tspan dy="-4.2">&#8203;</tspan> = 1/3</text>
+<rect x="500.0" y="202.0" width="260.0" height="72.0" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<line x1="485.0" y1="238.0" x2="775.0" y2="238.0" stroke="#888" stroke-width="1.1" stroke-dasharray="8 3 2 3"/>
+<polygon points="630.0,238.0 630.0,202.0 680.0,202.0" fill="#f9dede" stroke="#c62828" stroke-width="2"/>
+<polygon points="630.0,238.0 630.0,274.0 580.0,274.0" fill="#f9dede" stroke="#c62828" stroke-width="2"/>
+<line x1="630.0" y1="202.0" x2="630.0" y2="274.0" stroke="#c62828" stroke-width="1.4"/>
+<polygon points="680.0,202.0 670.0,206.2 670.0,197.8" fill="#c62828"/>
+<line x1="630.0" y1="202.0" x2="671.0" y2="202.0" stroke="#c62828" stroke-width="1.8"/>
+<polygon points="580.0,274.0 590.0,269.8 590.0,278.2" fill="#c62828"/>
+<line x1="630.0" y1="274.0" x2="589.0" y2="274.0" stroke="#c62828" stroke-width="1.8"/>
+<polygon points="660.6,216.0 650.6,220.2 650.6,211.8" fill="#c62828"/>
+<line x1="630.0" y1="216.0" x2="651.6" y2="216.0" stroke="#c62828" stroke-width="1.8"/>
+<polygon points="599.4,260.0 609.4,255.8 609.4,264.2" fill="#c62828"/>
+<line x1="630.0" y1="260.0" x2="608.4" y2="260.0" stroke="#c62828" stroke-width="1.8"/>
+<text x="696.0" y="220.9" fill="#c62828" font-size="14" text-anchor="start">τ<tspan dy="3.6" font-size="9.8">max</tspan><tspan dy="-3.6">&#8203;</tspan></text>
+<polygon points="488.0,274.0 483.8,264.0 492.2,264.0" fill="#888"/>
+<line x1="488.0" y1="238.0" x2="488.0" y2="265.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="488.0,202.0 492.2,212.0 483.8,212.0" fill="#888"/>
+<line x1="488.0" y1="238.0" x2="488.0" y2="211.0" stroke="#888" stroke-width="1.3"/>
+<text x="474.0" y="231.6" fill="#888" font-size="16" text-anchor="middle">b</text>
+<text x="735.0" y="294.2" fill="#888" font-size="12" text-anchor="middle">(extrait, h très long)</text>
+<text x="630.0" y="323.9" fill="#222" font-size="17" text-anchor="middle">τ<tspan dy="4.4" font-size="11.9">max</tspan><tspan dy="-4.4">&#8203;</tspan> = 3M<tspan dy="4.4" font-size="11.9">t</tspan><tspan dy="-4.4">&#8203;</tspan>/(h b²)     I<tspan dy="4.4" font-size="11.9">t</tspan><tspan dy="-4.4">&#8203;</tspan> = h b³/3</text>
+<text x="630.0" y="352.6" fill="#888" font-size="13" text-anchor="middle">τ linéaire sur l’épaisseur, nulle à mi-épaisseur</text>
+<text x="630.0" y="372.6" fill="#888" font-size="13" text-anchor="middle">c’est la base des sections ouvertes à parois minces</text></svg>

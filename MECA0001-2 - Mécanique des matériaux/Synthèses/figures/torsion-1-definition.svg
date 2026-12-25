@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="370" viewBox="0 0 840 370" font-family="Helvetica, Arial, sans-serif"><title>Barre tordue</title><rect width="840" height="370" rx="8" fill="#fff"/>
+<text x="255.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">Barre encastrée, M<tspan dy="4.2" font-size="11.2">t</tspan><tspan dy="-4.2">&#8203;</tspan> à l’extrémité</text>
+<text x="675.0" y="33.6" fill="#222" font-size="16" text-anchor="middle" font-weight="bold">De la rotation à τ</text>
+<line x1="515.0" y1="15.0" x2="515.0" y2="355.0" stroke="#ddd" stroke-width="1"/>
+<path d="M70,93 L390,93 A24,72 0 0 1 390,237 L70,237 Z" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<path d="M366,165 A24,72 0 1 1 414,165 A24,72 0 1 1 366,165 Z" fill="#dfeaf9" stroke="#222" stroke-width="2" />
+<line x1="70.0" y1="70.0" x2="70.0" y2="260.0" stroke="#222" stroke-width="3"/>
+<line x1="70.0" y1="75.0" x2="60.0" y2="85.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="95.0" x2="60.0" y2="105.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="115.0" x2="60.0" y2="125.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="135.0" x2="60.0" y2="145.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="155.0" x2="60.0" y2="165.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="175.0" x2="60.0" y2="185.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="195.0" x2="60.0" y2="205.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="215.0" x2="60.0" y2="225.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="235.0" x2="60.0" y2="245.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="255.0" x2="60.0" y2="265.0" stroke="#222" stroke-width="1.2"/>
+<line x1="70.0" y1="165.0" x2="366.0" y2="165.0" stroke="#888" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M70.0,165.0 L77.4,166.3 L84.8,167.6 L92.2,169.0 L99.6,170.3 L107.0,171.6 L114.4,172.9 L121.8,174.2 L129.3,175.5 L136.7,176.8 L144.1,178.1 L151.5,179.4 L159.0,180.7 L166.4,182.0 L173.9,183.3 L181.3,184.5 L188.8,185.8 L196.3,187.1 L203.8,188.3 L211.3,189.6 L218.8,190.8 L226.3,192.0 L233.9,193.2 L241.4,194.5 L249.0,195.7 L256.5,196.8 L264.1,198.0 L271.7,199.2 L279.4,200.3 L287.0,201.5 L294.7,202.6 L302.3,203.7 L310.0,204.8 L317.7,205.9 L325.4,207.0 L333.2,208.1 L340.9,209.1 L348.7,210.2 L356.5,211.2 L364.3,212.2 L372.2,213.2" fill="none" stroke="#1f5fbf" stroke-width="2.6" />
+<line x1="390.0" y1="165.0" x2="366.0" y2="165.0" stroke="#888" stroke-width="1.6"/>
+<line x1="390.0" y1="165.0" x2="372.2" y2="213.2" stroke="#1f5fbf" stroke-width="2.2"/>
+<circle cx="366.0" cy="165.0" r="4.5" fill="#888" stroke="#fff" stroke-width="1"/>
+<circle cx="372.2" cy="213.2" r="4.5" fill="#1f5fbf" stroke="#fff" stroke-width="1"/>
+<text x="353.0" y="157.6" fill="#888" font-size="16" text-anchor="middle">A</text>
+<text x="362.2" y="233.8" fill="#1f5fbf" font-size="16" text-anchor="middle">A′</text>
+<polygon points="462.0,165.0 452.0,169.2 452.0,160.8" fill="#d9730d"/>
+<line x1="390.0" y1="165.0" x2="453.0" y2="165.0" stroke="#d9730d" stroke-width="3"/>
+<polygon points="474.0,165.0 464.0,169.2 464.0,160.8" fill="#d9730d"/>
+<line x1="440.0" y1="165.0" x2="465.0" y2="165.0" stroke="#d9730d" stroke-width="3"/>
+<text x="466.0" y="151.3" fill="#d9730d" font-size="18" text-anchor="middle">M<tspan dy="4.7" font-size="12.6">t</tspan><tspan dy="-4.7">&#8203;</tspan></text>
+<path d="M180.0,165.0 A110,110 0 0 1 178.4,183.8" fill="none" stroke="#7b3fb5" stroke-width="1.8" />
+<polygon points="176.7,191.6 181.7,184.4 175.1,183.2" fill="#7b3fb5" stroke="none" stroke-width="0"/>
+<text x="194.0" y="183.9" fill="#7b3fb5" font-size="17" text-anchor="middle">γ</text>
+<text x="432.0" y="209.3" fill="#d9730d" font-size="18" text-anchor="middle">ψ</text>
+<line x1="424.0" y1="199.0" x2="382.0" y2="182.0" stroke="#d9730d" stroke-width="1"/>
+<polygon points="390.0,277.0 380.0,281.2 380.0,272.8" fill="#888"/>
+<line x1="230.0" y1="277.0" x2="381.0" y2="277.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="70.0,277.0 80.0,272.8 80.0,281.2" fill="#888"/>
+<line x1="230.0" y1="277.0" x2="79.0" y2="277.0" stroke="#888" stroke-width="1.3"/>
+<text x="230.0" y="298.6" fill="#888" font-size="16" text-anchor="middle">L</text>
+<text x="255.0" y="334.6" fill="#888" font-size="13" text-anchor="middle">la génératrice s’incline de γ, la section d’extrémité tourne de ψ</text>
+<text x="675.0" y="81.3" fill="#d9730d" font-size="18" text-anchor="middle">ψ = θ L</text>
+<text x="675.0" y="107.5" fill="#888" font-size="13" text-anchor="middle">rotation totale, θ par unité de longueur</text>
+<text x="675.0" y="154.3" fill="#7b3fb5" font-size="18" text-anchor="middle">γ = ρ θ</text>
+<text x="675.0" y="180.6" fill="#888" font-size="13" text-anchor="middle">distorsion à la distance ρ du centre</text>
+<text x="675.0" y="227.3" fill="#c62828" font-size="18" text-anchor="middle">τ = G γ = G θ ρ</text>
+<text x="675.0" y="253.6" fill="#888" font-size="13" text-anchor="middle">Hooke en cisaillement : linéaire en ρ</text>
+<text x="675.0" y="300.3" fill="#222" font-size="18" text-anchor="middle">M<tspan dy="4.7" font-size="12.6">t</tspan><tspan dy="-4.7">&#8203;</tspan> = ∫ τ ρ dA = G θ I<tspan dy="4.7" font-size="12.6">p</tspan><tspan dy="-4.7">&#8203;</tspan></text>
+<text x="675.0" y="327.6" fill="#222" font-size="16" text-anchor="middle">donc θ = M<tspan dy="4.2" font-size="11.2">t</tspan><tspan dy="-4.2">&#8203;</tspan>/(G I<tspan dy="4.2" font-size="11.2">p</tspan><tspan dy="-4.2">&#8203;</tspan>)</text></svg>

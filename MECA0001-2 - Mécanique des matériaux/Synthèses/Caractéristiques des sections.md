@@ -8,10 +8,14 @@ Ce qui caractérise une section droite : son **aire**, son **centre de gravité*
 
 $$S_x = \int_A y\,dA \qquad S_y = \int_A x\,dA \qquad x_G = \frac{S_y}{A} = \frac{\sum A_i x_i}{\sum A_i} \qquad y_G = \frac{\sum A_i y_i}{\sum A_i}$$
 
+![[section-1-moment-statique.svg|620]]
+
 - Avec deux axes de symétrie, le CG est à leur intersection ; avec un seul, il est sur cet axe.
 - Le moment statique par rapport à un axe passant par le CG est **nul**.
 - Pour une portion d'aire : $S = A_{portion} \times d$, où $d$ est la distance de son CG à l'axe. Sert pour $\tau = TS_n/(eI)$.
 - Quart de disque de rayon $r$ : CG à $\dfrac{4r}{3\pi}$ de chaque bord droit. Secteur de tube (rayons $r_i$, $r_e$) sur un quart : $S = \dfrac{r_e^3 - r_i^3}{3}$.
+
+![[section-2-centre-de-gravite.svg|700]]
 
 ## Inerties flexionnelles
 
@@ -24,11 +28,19 @@ $$I_x = \int_A y^2\,dA \qquad I_y = \int_A x^2\,dA \qquad I_{xy} = \int_A xy\,dA
 | Disque de diamètre $d$ | $\pi d^4/64$ (polaire : $\pi d^4/32$) |
 | Tube $d_e$, $d_i$ | $\pi(d_e^4 - d_i^4)/64$ |
 
+![[section-3-inerties-usuelles.svg|700]]
+
+*Dans $I_x$, la distance $y$ à l'axe est au carré : c'est donc la dimension **perpendiculaire à l'axe** qui est au cube.*
+
 **Théorème de transport (Steiner / Huygens)** :
 
 $$I_x = \sum_i \big(I_{x,i}^{propre} + A_i\,\Delta y_i^2\big) \qquad I_{xy} = \sum_i \big(I_{xy,i}^{propre} + A_i\,\Delta x_i\,\Delta y_i\big)$$
 
 Les $\Delta$ sont mesurés du CG de chaque morceau au **CG de la section entière**. Les signes de $\Delta x_i\,\Delta y_i$ comptent.
+
+![[section-4-steiner.svg|700]]
+
+*Ici les deux morceaux donnent un produit $\Delta x\,\Delta y$ négatif : la matière est en haut à gauche et en bas à droite de G, donc $I_{xy} < 0$.*
 
 Section évidée : $I = I_{plein} - I_{trou}$ (tube, profil avec trou).
 
@@ -42,10 +54,16 @@ Rotation des axes : $I_{x'} = \frac12(I_x+I_y) + \frac12(I_x-I_y)\cos 2\alpha - 
 
 > [!tip] Quel $\alpha$ donne l'inertie **maximale** ? Celui de **signe opposé** à $I_{xy}$, pour $\alpha \in [-\pi/2, \pi/2]$. Physiquement, l'axe d'inertie maximale est celui dont la matière est la plus **éloignée**. Pour un double-té, c'est l'axe parallèle aux semelles.
 
+![[section-5-axes-principaux.svg|700]]
+
+*À droite, la même cornière que pour Steiner. Contrôle : $I_1 + I_2 = I_x + I_y$.*
+
 ## Grandeurs dérivées
 
 - **Module de flexion** $W = I / v_{max}$, d'où $\sigma_{max} = M/W$. Rectangle : $W = bh^2/6$.
 - **Rayon de giration** $i = \sqrt{I/A}$ (sert en [[Second ordre et flambement|flambement]]).
+
+![[section-6-module-rayon.svg|680]]
 
 ## Méthode (TP « Inertie »)
 
@@ -57,6 +75,8 @@ Rotation des axes : $I_{x'} = \frac12(I_x+I_y) + \frac12(I_x-I_y)\cos 2\alpha - 
 ## Exemples résolus
 
 - [[TP07_Inertie.pdf]] (intitulé « TP06 » dans le document) : ex. 10c (HEB 300 renforcé, section reconstituée), ex. 11 (section percée d'un trou circulaire).
+
+![[section-7-tp07-ex10c.svg|700]]
 
 ## Où relire
 

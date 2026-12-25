@@ -65,7 +65,7 @@ Exemple de la synthèse 2019, $\sigma_{11} = 30$, $\sigma_{22} = -10$, $\sigma_{
 
 ![[mohr-5-pole.svg|700]]
 
-*Chaque droite issue du pôle est parallèle à la facette de même couleur dessinée à gauche (hachures côté matière).*
+> [!warning] *Chaque droite issue du pôle est parallèle à la facette de même couleur dessinée à gauche (hachures côté matière).*
 
 Le même état de contrainte, vu sur trois orientations de l'élément :
 

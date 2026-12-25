@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" font-family="Helvetica, Arial, sans-serif"><title>Bien orienter une poutre</title><rect width="800" height="350" rx="8" fill="#fff"/>
+<text x="200.0" y="33.6" fill="#2e7d32" font-size="16" text-anchor="middle" font-weight="bold">Debout : axe fort</text>
+<text x="600.0" y="33.6" fill="#c62828" font-size="16" text-anchor="middle" font-weight="bold">À plat : axe faible</text>
+<line x1="400.0" y1="15.0" x2="400.0" y2="335.0" stroke="#ddd" stroke-width="1"/>
+<rect x="115.0" y="100.0" width="70.0" height="140.0" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<line x1="60.0" y1="170.0" x2="360.0" y2="170.0" stroke="#888" stroke-width="1.1" stroke-dasharray="8 3 2 3"/>
+<polygon points="122.0,97.0 117.8,87.0 126.2,87.0" fill="#7b3fb5"/>
+<line x1="122.0" y1="68.0" x2="122.0" y2="88.0" stroke="#7b3fb5" stroke-width="1.8"/>
+<polygon points="150.0,97.0 145.8,87.0 154.2,87.0" fill="#7b3fb5"/>
+<line x1="150.0" y1="68.0" x2="150.0" y2="88.0" stroke="#7b3fb5" stroke-width="1.8"/>
+<polygon points="178.0,97.0 173.8,87.0 182.2,87.0" fill="#7b3fb5"/>
+<line x1="178.0" y1="68.0" x2="178.0" y2="88.0" stroke="#7b3fb5" stroke-width="1.8"/>
+<text x="197.0" y="82.0" fill="#7b3fb5" font-size="17" text-anchor="middle">q</text>
+<polygon points="185.0,254.0 175.0,258.2 175.0,249.8" fill="#888"/>
+<line x1="150.0" y1="254.0" x2="176.0" y2="254.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="115.0,254.0 125.0,249.8 125.0,258.2" fill="#888"/>
+<line x1="150.0" y1="254.0" x2="124.0" y2="254.0" stroke="#888" stroke-width="1.3"/>
+<text x="150.0" y="275.6" fill="#888" font-size="16" text-anchor="middle">b</text>
+<polygon points="101.0,240.0 96.8,230.0 105.2,230.0" fill="#888"/>
+<line x1="101.0" y1="170.0" x2="101.0" y2="231.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="101.0,100.0 105.2,110.0 96.8,110.0" fill="#888"/>
+<line x1="101.0" y1="170.0" x2="101.0" y2="109.0" stroke="#888" stroke-width="1.3"/>
+<text x="87.0" y="159.6" fill="#888" font-size="16" text-anchor="middle">h</text>
+<polygon points="300.0,170.0 300.0,100.0 275.0,100.0" fill="#f9dede" stroke="#c62828" stroke-width="2"/>
+<polygon points="300.0,170.0 300.0,240.0 325.0,240.0" fill="#dfeaf9" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="300.0" y1="92.0" x2="300.0" y2="248.0" stroke="#222" stroke-width="2"/>
+<text x="312.5" y="265.6" fill="#1f5fbf" font-size="16" text-anchor="middle">σ<tspan dy="4.2" font-size="11.2">0</tspan><tspan dy="-4.2">&#8203;</tspan></text>
+<text x="200.0" y="295.6" fill="#222" font-size="16" text-anchor="middle">W = bh²/6     σ<tspan dy="4.2" font-size="11.2">max</tspan><tspan dy="-4.2">&#8203;</tspan> = 3qL²/(4bh²)</text>
+<text x="200.0" y="325.2" fill="#2e7d32" font-size="15" text-anchor="middle">référence</text>
+<rect x="480.0" y="135.0" width="140.0" height="70.0" fill="#eef2f7" stroke="#222" stroke-width="2" />
+<line x1="460.0" y1="170.0" x2="760.0" y2="170.0" stroke="#888" stroke-width="1.1" stroke-dasharray="8 3 2 3"/>
+<polygon points="494.0,132.0 489.8,122.0 498.2,122.0" fill="#7b3fb5"/>
+<line x1="494.0" y1="103.0" x2="494.0" y2="123.0" stroke="#7b3fb5" stroke-width="1.8"/>
+<polygon points="550.0,132.0 545.8,122.0 554.2,122.0" fill="#7b3fb5"/>
+<line x1="550.0" y1="103.0" x2="550.0" y2="123.0" stroke="#7b3fb5" stroke-width="1.8"/>
+<polygon points="606.0,132.0 601.8,122.0 610.2,122.0" fill="#7b3fb5"/>
+<line x1="606.0" y1="103.0" x2="606.0" y2="123.0" stroke="#7b3fb5" stroke-width="1.8"/>
+<text x="632.0" y="117.0" fill="#7b3fb5" font-size="17" text-anchor="middle">q</text>
+<polygon points="620.0,219.0 610.0,223.2 610.0,214.8" fill="#888"/>
+<line x1="550.0" y1="219.0" x2="611.0" y2="219.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="480.0,219.0 490.0,214.8 490.0,223.2" fill="#888"/>
+<line x1="550.0" y1="219.0" x2="489.0" y2="219.0" stroke="#888" stroke-width="1.3"/>
+<text x="550.0" y="240.6" fill="#888" font-size="16" text-anchor="middle">h</text>
+<polygon points="466.0,205.0 461.8,195.0 470.2,195.0" fill="#888"/>
+<line x1="466.0" y1="170.0" x2="466.0" y2="196.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="466.0,135.0 470.2,145.0 461.8,145.0" fill="#888"/>
+<line x1="466.0" y1="170.0" x2="466.0" y2="144.0" stroke="#888" stroke-width="1.3"/>
+<text x="452.0" y="159.6" fill="#888" font-size="16" text-anchor="middle">b</text>
+<polygon points="700.0,170.0 700.0,135.0 650.0,135.0" fill="#f9dede" stroke="#c62828" stroke-width="2"/>
+<polygon points="700.0,170.0 700.0,205.0 750.0,205.0" fill="#dfeaf9" stroke="#1f5fbf" stroke-width="2"/>
+<line x1="700.0" y1="127.0" x2="700.0" y2="213.0" stroke="#222" stroke-width="2"/>
+<text x="725.0" y="230.6" fill="#1f5fbf" font-size="16" text-anchor="middle">2σ<tspan dy="4.2" font-size="11.2">0</tspan><tspan dy="-4.2">&#8203;</tspan></text>
+<text x="600.0" y="295.6" fill="#222" font-size="16" text-anchor="middle">W = hb²/6     σ<tspan dy="4.2" font-size="11.2">max</tspan><tspan dy="-4.2">&#8203;</tspan> = 3qL²/(4hb²)</text>
+<text x="600.0" y="325.2" fill="#c62828" font-size="15" text-anchor="middle">contrainte × h/b  (ici h = 2b : le double)</text></svg>
