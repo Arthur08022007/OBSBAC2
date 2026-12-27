@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Helvetica, Arial, sans-serif"><title>Expérience de Hertz (1887)</title><rect width="800" height="340" rx="8" fill="#fff"/>
+<text x="190.0" y="30.0" fill="#222" font-size="15" text-anchor="middle" font-weight="bold">Émetteur</text>
+<text x="640.0" y="30.0" fill="#222" font-size="15" text-anchor="middle" font-weight="bold">Récepteur</text>
+<rect x="110.0" y="60.0" width="160.0" height="60.0" rx="5" fill="#fdf0d0" fill-opacity="1" stroke="#d9730d" stroke-width="1.6"/>
+<text x="190.0" y="87.0" fill="#222" font-size="14" text-anchor="middle">bobine d’induction</text>
+<text x="190.0" y="106.0" fill="#888" font-size="13" text-anchor="middle">(haute tension)</text>
+<path d="M140.0,120.0 L140.0,190.0 L163.0,215.0" fill="none" fill-opacity="1" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<path d="M240.0,120.0 L240.0,190.0 L217.0,215.0" fill="none" fill-opacity="1" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="50.0" y1="220.0" x2="170.0" y2="220.0" stroke="#222" stroke-width="4"/>
+<line x1="210.0" y1="220.0" x2="330.0" y2="220.0" stroke="#222" stroke-width="4"/>
+<circle cx="45.0" cy="220.0" r="18" fill="#ddd" stroke="#222" stroke-width="1.4"/>
+<circle cx="335.0" cy="220.0" r="18" fill="#ddd" stroke="#222" stroke-width="1.4"/>
+<circle cx="170.0" cy="220.0" r="9" fill="#c62828" stroke="#222" stroke-width="1.4"/>
+<circle cx="210.0" cy="220.0" r="9" fill="#1f5fbf" stroke="#222" stroke-width="1.4"/>
+<path d="M180.0,220.0 L187.0,214.0 L191.0,225.0 L200.0,220.0" fill="none" fill-opacity="1" stroke="#d9730d" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="190.0" y="252.0" fill="#d9730d" font-size="14" text-anchor="middle">éclateur : charges accélérées</text>
+<text x="190.0" y="272.0" fill="#d9730d" font-size="14" text-anchor="middle">dans un circuit LC oscillant</text>
+<path d="M359.8,262.3 L360.3,260.3 L360.8,258.2 L361.2,256.1 L361.7,254.0 L362.1,251.9 L362.4,249.8 L362.8,247.7 L363.1,245.6 L363.4,243.4 L363.7,241.3 L363.9,239.2 L364.2,237.1 L364.4,234.9 L364.5,232.8 L364.7,230.7 L364.8,228.5 L364.9,226.4 L364.9,224.3 L365.0,222.1 L365.0,220.0 L365.0,217.9 L364.9,215.7 L364.9,213.6 L364.8,211.5 L364.7,209.3 L364.5,207.2 L364.4,205.1 L364.2,202.9 L363.9,200.8 L363.7,198.7 L363.4,196.6 L363.1,194.4 L362.8,192.3 L362.4,190.2 L362.1,188.1 L361.7,186.0 L361.2,183.9 L360.8,181.8 L360.3,179.7 L359.8,177.7" fill="none" fill-opacity="1" stroke="#7b3fb5" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M396.7,271.5 L397.3,269.0 L397.9,266.5 L398.4,263.9 L398.9,261.4 L399.4,258.8 L399.9,256.3 L400.3,253.7 L400.7,251.1 L401.1,248.5 L401.4,246.0 L401.7,243.4 L402.0,240.8 L402.2,238.2 L402.4,235.6 L402.6,233.0 L402.7,230.4 L402.9,227.8 L402.9,225.2 L403.0,222.6 L403.0,220.0 L403.0,217.4 L402.9,214.8 L402.9,212.2 L402.7,209.6 L402.6,207.0 L402.4,204.4 L402.2,201.8 L402.0,199.2 L401.7,196.6 L401.4,194.0 L401.1,191.5 L400.7,188.9 L400.3,186.3 L399.9,183.7 L399.4,181.2 L398.9,178.6 L398.4,176.1 L397.9,173.5 L397.3,171.0 L396.7,168.5" fill="none" fill-opacity="1" stroke="#7b3fb5" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M433.5,280.7 L434.3,277.7 L435.0,274.8 L435.6,271.8 L436.2,268.8 L436.8,265.7 L437.3,262.7 L437.8,259.7 L438.3,256.7 L438.7,253.6 L439.1,250.6 L439.5,247.5 L439.8,244.5 L440.1,241.4 L440.3,238.4 L440.5,235.3 L440.7,232.3 L440.8,229.2 L440.9,226.1 L441.0,223.1 L441.0,220.0 L441.0,216.9 L440.9,213.9 L440.8,210.8 L440.7,207.7 L440.5,204.7 L440.3,201.6 L440.1,198.6 L439.8,195.5 L439.5,192.5 L439.1,189.4 L438.7,186.4 L438.3,183.3 L437.8,180.3 L437.3,177.3 L436.8,174.3 L436.2,171.2 L435.6,168.2 L435.0,165.2 L434.3,162.3 L433.5,159.3" fill="none" fill-opacity="1" stroke="#7b3fb5" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M470.4,289.9 L471.2,286.5 L472.0,283.0 L472.8,279.6 L473.5,276.1 L474.2,272.7 L474.8,269.2 L475.4,265.7 L475.9,262.2 L476.4,258.7 L476.8,255.2 L477.3,251.7 L477.6,248.2 L477.9,244.7 L478.2,241.2 L478.5,237.6 L478.7,234.1 L478.8,230.6 L478.9,227.1 L479.0,223.5 L479.0,220.0 L479.0,216.5 L478.9,212.9 L478.8,209.4 L478.7,205.9 L478.5,202.4 L478.2,198.8 L477.9,195.3 L477.6,191.8 L477.3,188.3 L476.8,184.8 L476.4,181.3 L475.9,177.8 L475.4,174.3 L474.8,170.8 L474.2,167.3 L473.5,163.9 L472.8,160.4 L472.0,157.0 L471.2,153.5 L470.4,150.1" fill="none" fill-opacity="1" stroke="#7b3fb5" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M507.3,299.1 L508.2,295.2 L509.1,291.3 L510.0,287.4 L510.8,283.5 L511.5,279.6 L512.2,275.7 L512.9,271.7 L513.5,267.8 L514.1,263.8 L514.6,259.9 L515.0,255.9 L515.4,251.9 L515.8,247.9 L516.1,243.9 L516.4,240.0 L516.6,236.0 L516.8,232.0 L516.9,228.0 L517.0,224.0 L517.0,220.0 L517.0,216.0 L516.9,212.0 L516.8,208.0 L516.6,204.0 L516.4,200.0 L516.1,196.1 L515.8,192.1 L515.4,188.1 L515.0,184.1 L514.6,180.1 L514.1,176.2 L513.5,172.2 L512.9,168.3 L512.2,164.3 L511.5,160.4 L510.8,156.5 L510.0,152.6 L509.1,148.7 L508.2,144.8 L507.3,140.9" fill="none" fill-opacity="1" stroke="#7b3fb5" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="385.0" y1="150.0" x2="491.0" y2="150.0" stroke="#7b3fb5" stroke-width="2"/>
+<polygon points="500.0,150.0 490.0,145.8 490.0,154.2" fill="#7b3fb5"/>
+<text x="442.0" y="138.0" fill="#7b3fb5" font-size="14" text-anchor="middle">onde EM, vitesse c</text>
+<path d="M627.8,131.1 L617.8,133.6 L608.2,137.6 L599.4,143.0 L591.4,149.6 L584.5,157.4 L578.8,166.1 L574.4,175.5 L571.5,185.4 L570.1,195.7 L570.3,206.1 L571.9,216.3 L575.1,226.2 L579.7,235.5 L585.6,244.1 L592.7,251.6 L600.9,258.0 L609.9,263.2 L619.5,266.9 L629.7,269.2 L640.0,270.0 L650.3,269.2 L660.5,266.9 L670.1,263.2 L679.1,258.0 L687.3,251.6 L694.4,244.1 L700.3,235.5 L704.9,226.2 L708.1,216.3 L709.7,206.1 L709.9,195.7 L708.5,185.4 L705.6,175.5 L701.2,166.1 L695.5,157.4 L688.6,149.6 L680.6,143.0 L671.8,137.6 L662.2,133.6 L652.2,131.1" fill="none" fill-opacity="1" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="627.5" cy="131.0" r="6" fill="#888" stroke="#222" stroke-width="1.2"/>
+<circle cx="652.5" cy="131.0" r="6" fill="#888" stroke="#222" stroke-width="1.2"/>
+<path d="M630.0,131.0 L637.0,125.0 L641.0,136.0 L650.0,131.0" fill="none" fill-opacity="1" stroke="#d9730d" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="640.0" y="108.0" fill="#d9730d" font-size="14" text-anchor="middle">étincelle</text>
+<rect x="633.0" y="270.0" width="14.0" height="42.0" rx="3" fill="#8d5a3a" fill-opacity="1" stroke="#222" stroke-width="1.2"/>
+<text x="640.0" y="205.0" fill="#222" font-size="14" text-anchor="middle">anneau</text>
+<text x="640.0" y="222.0" fill="#222" font-size="14" text-anchor="middle">métallique</text>
+<line x1="199.0" y1="322.0" x2="591.0" y2="322.0" stroke="#888" stroke-width="1.3"/>
+<polygon points="600.0,322.0 590.0,317.8 590.0,326.2" fill="#888"/>
+<polygon points="190.0,322.0 200.0,326.2 200.0,317.8" fill="#888"/>
+<text x="395.0" y="315.0" fill="#888" font-size="15" text-anchor="middle">10 à 15 m, sans aucun fil</text></svg>

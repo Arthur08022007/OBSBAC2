@@ -35,6 +35,10 @@ Les conditions aux limites ne laissent subsister que certaines longueurs d'onde.
 
 $$\boxed{\lambda_n=\frac{2L}n,\qquad f_n=\frac{n}{2L}\sqrt{\frac T\mu}=nf_1}\qquad n=1,2,3\dots$$
 
+![[phys3-corde-melde.svg|740]]
+
+**Montage de la corde vibrante** *(complément, pas dans les slides)* : le vibreur impose $f$, la masse suspendue impose la tension $T=Mg$. Des fuseaux stables n'apparaissent que si $L$ est un multiple entier de $\lambda/2$. L'extrémité côté vibreur bouge très peu : on l'assimile à un nœud.
+
 **Tuyaux**
 
 | Tuyau | $f_n$ | $n$ |
@@ -50,6 +54,8 @@ Au bout ouvert : ventre de déplacement, donc **nœud de pression**. Au bout fer
 > $f_1=\frac1{2L}\sqrt{T/\mu}$. Tendre la corde monte le son, mais en racine : quadrupler $T$ double $f$. Une corde plus lourde ($\mu$ grand) sonne plus grave, d'où les grosses cordes de basse. Raccourcir $L$ avec le doigt monte le son : c'est le jeu du musicien, alors que $T$ sert à accorder et $\mu$ à concevoir.
 
 ## Exemple résolu - mesurer c avec du chocolat (sept. 2025)
+
+![[phys3-micro-ondes.svg|720]]
 
 Sans rotation du plateau, l'onde stationnaire du four fait fondre le chocolat aux **ventres**. Deux points chauds voisins sont distants de $d=\lambda/2$ :
 

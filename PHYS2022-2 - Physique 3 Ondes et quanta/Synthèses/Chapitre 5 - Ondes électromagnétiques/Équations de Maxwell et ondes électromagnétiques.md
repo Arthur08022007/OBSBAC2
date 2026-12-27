@@ -68,6 +68,8 @@ L'équation d'onde est vérifiée si et seulement si $k^2=\omega^2/c^2$, soit $\
 
 ### Le trièdre $(\vec k,\vec E,\vec B)$
 
+![[phys3-onde-plane.svg|720]]
+
 Sur une telle onde, $\nabla\to i\vec k$ et $\partial_t\to-i\omega$. Les équations de Maxwell deviennent algébriques :
 
 | Maxwell | devient | donc |
@@ -91,7 +93,15 @@ $\vec E$ et $\vec B$ sont **en phase**. La direction de $\vec k$ est celle de la
 | Fizeau, 1849 | roue dentée | $3{,}1\cdot10^8$ m/s |
 | depuis 1983 | valeur **fixée** | elle définit le mètre |
 
+![[phys3-fizeau.svg|760]]
+
+**Fizeau** : la lumière passe par un creux de la roue, va au miroir et revient. Si la roue a tourné d'une demi-période de denture pendant l'aller-retour, une dent bloque le retour. Le temps très court $2d/c$ est ainsi ramené à une vitesse de rotation : $c=4dNf$. *(Le nombre de dents et la vitesse de rotation sont les valeurs historiques, pas celles des slides.)*
+
 Hertz (1887) produit et détecte les premières ondes électromagnétiques artificielles.
+
+![[phys3-hertz.svg|740]]
+
+**Hertz** : la décharge de l'éclateur accélère des charges, qui rayonnent. L'onde induit un courant dans l'anneau, non relié à l'émetteur, et une petite étincelle y apparaît.
 
 ## Spectre
 

@@ -58,6 +58,8 @@ Les équations de Maxwell sont des équations aux dérivées partielles couplée
 
 ## Réflexion totale interne
 
+![[phys3-reflexion-totale.svg|760]]
+
 Deux conditions :
 
 1. passer d'un milieu **plus** réfringent vers un **moins** réfringent, $n_1>n_2$ ;
@@ -88,6 +90,8 @@ $$\sin\theta=\frac{R-d}R\geq\frac1n\;\Rightarrow\;\boxed{R_{min}=\frac{nd}{n-1}}
 Ordre de grandeur : $n=1{,}5$ donne $R_{min}=3d$. Pour $d\to0$, une réserve : si $d$ approche $\lambda$, l'optique géométrique ne s'applique plus.
 
 ## Dispersion
+
+![[phys3-prisme.svg|700]]
 
 $n$ dépend de $\lambda$ : dans le verre, il est plus grand pour le bleu, qui est donc **plus dévié** par un prisme. Le spectre du Soleil présente des raies sombres (**Fraunhofer**), dues à l'absorption ; leur explication est quantique.
 

@@ -42,6 +42,10 @@ On écrit $x=Ae^{i(\omega t+\varphi)}$ et on prend la partie réelle à la fin. 
 
 $$\ddot x+2\beta\dot x+\omega_0^2x=\frac{F_0}{m}\cos\omega t$$
 
+![[phys3-oscillateur-force.svg|720]]
+
+**Montage** : un moteur excentrique fait monter et descendre le haut du ressort, ce qui revient à appliquer $F_0\cos\omega t$ à la masse. Le disque plongé dans le fluide fournit l'amortissement. On règle la vitesse du moteur et on mesure l'amplitude.
+
 La solution est la somme de deux termes :
 
 - un **transitoire** (solution homogène) en $e^{-\beta t}$, qui disparaît ;

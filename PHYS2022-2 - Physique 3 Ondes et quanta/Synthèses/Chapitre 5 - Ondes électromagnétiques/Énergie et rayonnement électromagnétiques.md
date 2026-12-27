@@ -33,6 +33,8 @@ $$P=\frac1A\frac{dp}{dt}=\frac1c\frac{1}{A}\frac{dU}{dt}\;\Rightarrow\;\boxed{P=
 | absorbante | 1 |
 | réfléchissante | 2 (le rebond double la variation de $p$) |
 
+![[phys3-pression-radiation.svg|700]]
+
 > [!tip] La lecture corpusculaire (sept. 2025)
 > Un photon a une masse nulle, donc $E=pc$ et $p=E/c=h\nu/c$. Un faisceau de $N$ photons par seconde et par m² transporte $S=Nh\nu$ et une quantité de mouvement $Nh\nu/c=S/c$ : on retrouve la même pression. Le concept moderne de quantum de lumière est dû à **Einstein** (1905, effet photoélectrique) ; voir [[Quanta et dualité onde-particule]].
 
@@ -76,6 +78,8 @@ Une charge immobile a un champ statique ; en mouvement uniforme, son champ l'acc
 - L'onde émise n'est pas plane ; elle le paraît localement, loin de la source.
 
 ### Antenne dipolaire
+
+![[phys3-antenne-dipolaire.svg|700]]
 
 Un courant alternatif fait osciller des charges, donc les accélère en permanence. L'antenne demi-onde émet surtout **perpendiculairement** à son axe et rien le long de celui-ci. Même loi pour les molécules de l'air : [[Polarisation et diffusion#Polarisation par diffusion]].
 

@@ -11,6 +11,10 @@ Des sources **cohérentes** (déphasage constant) et **monochromatiques**. Deux 
 
 ## Fentes de Young
 
+![[phys3-young-montage.svg|760]]
+
+**Montage** : la fente $S_0$ fournit une onde unique, que $S_1$ et $S_2$ divisent en deux sources cohérentes. Géométrie du calcul :
+
 ![[phys3-young.svg|760]]
 
 Pour $L\gg d$, les deux rayons sont quasi parallèles. La **différence de marche** vaut $\delta=r_2-r_1=d\sin\theta$. Un chemin plus long d'un nombre entier de $\lambda$ remet les ondes en phase.
@@ -39,6 +43,8 @@ $$\boxed{I=I_{max}\cos^2\!\left(\frac{\pi d\sin\theta}\lambda\right)\approx I_{m
 Une particule de quantité de mouvement $p$ a une longueur d'onde de de Broglie $\lambda=h/p$. L'onde associée passe par les deux fentes et interfère ; chaque électron est pourtant détecté en **un seul point**. La figure se construit impact par impact : elle décrit une **probabilité** de présence. Elle apparaît même si les électrons passent un à un. Voir [[Quanta et dualité onde-particule]].
 
 ## Réseau de $N$ fentes
+
+![[phys3-reseau.svg|760]]
 
 Maxima principaux aux mêmes angles, $d\sin\theta=m\lambda$, mais **plus intenses et plus fins** quand $N$ croît, séparés par $N-2$ maxima secondaires. C'est l'outil des spectroscopes.
 
@@ -69,6 +75,8 @@ $$\boxed{r\approx\sqrt{\frac{m\lambda R}{n_{film}}}}\qquad m=0,1,2\dots$$
 Le centre ($t=0$) est **sombre** ; les anneaux se resserrent vers l'extérieur, car $r\propto\sqrt m$.
 
 ## Diffraction par une fente
+
+![[phys3-diffraction-fente.svg|740]]
 
 Une ouverture de largeur $a$ étale la lumière d'autant plus que $a$ est petit devant $\lambda$. En coupant la fente en paires de zones qui s'annulent, on trouve les **minima** :
 

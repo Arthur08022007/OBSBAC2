@@ -9,12 +9,18 @@ Retour à [[PHYS2022-2 - Physique 3 Ondes et quanta]] · précédent : [[Polaris
 
 Maxwell prédit une vitesse $c$ sans dire par rapport à quoi. On imagine un support, l'**éther** ; l'expérience de **Michelson-Morley** cherche le mouvement de la Terre dans celui-ci et ne trouve **rien**. Par ailleurs, la force entre un conducteur et une charge est magnétique dans un référentiel et électrique dans l'autre : $\vec E$ et $\vec B$ sont relatifs.
 
+![[phys3-michelson.svg|740]]
+
+**Montage** : une lame semi-réfléchissante envoie la lumière dans deux bras perpendiculaires, puis recombine les faisceaux. Un vent d'éther rendrait les deux trajets inégaux en durée, et les franges se déplaceraient en tournant l'appareil. Elles ne bougent pas.
+
 ## Les deux postulats (Einstein, 1905)
 
 1. Les lois de la physique sont les mêmes dans tous les référentiels inertiels.
 2. La vitesse de la lumière dans le vide est $c$ dans tous les référentiels inertiels.
 
 ## Dilatation du temps
+
+![[phys3-horloge-lumiere.svg|740]]
 
 Horloge à lumière : un éclair fait un trajet vertical de durée $t_0$ dans le référentiel de l'horloge, donc de longueur $ct_0$. Vu d'un référentiel où l'horloge avance à $v$, le trajet est oblique, plus long, mais parcouru à la **même** vitesse $c$ :
 
@@ -47,6 +53,10 @@ $$\boxed{E^2=p^2c^2+m^2c^4}$$
 - Des masses **accélérées** émettent des **ondes gravitationnelles**, comme les charges accélérées émettent des ondes électromagnétiques.
 
 **Détection** : un interféromètre de Michelson aux bras de 4 km (**LIGO**) compare les deux trajets ; première détection le **14 septembre 2015**. Projet suivant : **Einstein Telescope**, triangle de 10 km de côté, à 200-300 m sous terre.
+
+![[phys3-ligo.svg|740]]
+
+Même principe que Michelson-Morley. Au repos, les deux faisceaux arrivent en opposition et le détecteur ne voit rien. Au passage de l'onde, la différence de longueur des bras les déphase et de la lumière apparaît.
 
 ## Où relire
 

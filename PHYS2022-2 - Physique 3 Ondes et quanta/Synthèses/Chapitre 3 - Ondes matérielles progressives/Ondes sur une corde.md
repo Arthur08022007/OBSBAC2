@@ -74,6 +74,8 @@ L'énergie est **quadratique en amplitude** et en fréquence : c'est le commenta
 
 ## Réflexion et transmission
 
+![[phys3-reflexion-corde.svg|760]]
+
 | Situation | Onde réfléchie |
 | --- | --- |
 | extrémité **fixe** | **inversée** |

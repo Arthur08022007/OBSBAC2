@@ -13,6 +13,8 @@ Un **Polaroid** (Land, 1932) contient de longues chaînes moléculaires alignée
 
 ## Loi de Malus
 
+![[phys3-malus.svg|760]]
+
 Le filtre ne laisse passer que la composante $E_0\cos\theta$ ; l'intensité va comme le carré :
 
 $$\boxed{I=I_0\cos^2\theta}$$

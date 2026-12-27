@@ -34,6 +34,8 @@ $U$ est maximale aux extrémités, $K$ au passage à l'équilibre. L'énergie es
 
 ## Les autres oscillateurs du cours
 
+![[phys3-oscillateurs.svg|760]]
+
 | Système | Équation | $\omega$ |
 | --- | --- | --- |
 | Masse-ressort | $m\ddot x+kx=0$ | $\sqrt{k/m}$ |

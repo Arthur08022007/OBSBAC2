@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="390" viewBox="0 0 800 390" font-family="Helvetica, Arial, sans-serif"><title>Interféromètre de Michelson et Morley</title><rect width="800" height="390" rx="8" fill="#fff"/>
+<rect x="30.0" y="180.0" width="75.0" height="40.0" rx="5" fill="#fdf0d0" fill-opacity="1" stroke="#d9730d" stroke-width="1.6"/>
+<text x="67.0" y="205.0" fill="#d9730d" font-size="14" text-anchor="middle">source</text>
+<line x1="105.0" y1="200.0" x2="270.0" y2="200.0" stroke="#d9730d" stroke-width="2.4"/>
+<polygon points="195.8,200.0 185.8,195.8 185.8,204.2" fill="#d9730d"/>
+<line x1="270.0" y1="196.0" x2="467.0" y2="196.0" stroke="#1f5fbf" stroke-width="2"/>
+<polygon points="476.0,196.0 466.0,191.8 466.0,200.2" fill="#1f5fbf"/>
+<line x1="480.0" y1="204.0" x2="285.0" y2="204.0" stroke="#1f5fbf" stroke-width="2"/>
+<polygon points="276.0,204.0 286.0,208.2 286.0,199.8" fill="#1f5fbf"/>
+<line x1="266.0" y1="200.0" x2="266.0" y2="61.0" stroke="#2e7d32" stroke-width="2"/>
+<polygon points="266.0,52.0 261.8,62.0 270.2,62.0" fill="#2e7d32"/>
+<line x1="274.0" y1="48.0" x2="274.0" y2="185.0" stroke="#2e7d32" stroke-width="2"/>
+<polygon points="274.0,194.0 278.2,184.0 269.8,184.0" fill="#2e7d32"/>
+<line x1="244.0" y1="226.0" x2="296.0" y2="174.0" stroke="#7b3fb5" stroke-width="4"/>
+<text x="234.0" y="246.0" fill="#7b3fb5" font-size="14" text-anchor="end">M<tspan dy="3.6" font-size="9.8">0</tspan><tspan dy="-3.6">&#8203;</tspan>, lame</text>
+<text x="234.0" y="263.0" fill="#7b3fb5" font-size="14" text-anchor="end">semi-réfléchissante</text>
+<line x1="482.0" y1="165.0" x2="482.0" y2="235.0" stroke="#222" stroke-width="2.4"/>
+<line x1="482.0" y1="170.0" x2="490.0" y2="165.0" stroke="#888" stroke-width="1"/>
+<line x1="482.0" y1="180.0" x2="490.0" y2="175.0" stroke="#888" stroke-width="1"/>
+<line x1="482.0" y1="190.0" x2="490.0" y2="185.0" stroke="#888" stroke-width="1"/>
+<line x1="482.0" y1="200.0" x2="490.0" y2="195.0" stroke="#888" stroke-width="1"/>
+<line x1="482.0" y1="210.0" x2="490.0" y2="205.0" stroke="#888" stroke-width="1"/>
+<line x1="482.0" y1="220.0" x2="490.0" y2="215.0" stroke="#888" stroke-width="1"/>
+<line x1="482.0" y1="230.0" x2="490.0" y2="225.0" stroke="#888" stroke-width="1"/>
+<text x="500.0" y="250.0" fill="#222" font-size="14" text-anchor="middle">miroir M<tspan dy="3.6" font-size="9.8">2</tspan><tspan dy="-3.6">&#8203;</tspan></text>
+<line x1="235.0" y1="46.0" x2="305.0" y2="46.0" stroke="#222" stroke-width="2.4"/>
+<line x1="240.0" y1="46.0" x2="235.0" y2="38.0" stroke="#888" stroke-width="1"/>
+<line x1="250.0" y1="46.0" x2="245.0" y2="38.0" stroke="#888" stroke-width="1"/>
+<line x1="260.0" y1="46.0" x2="255.0" y2="38.0" stroke="#888" stroke-width="1"/>
+<line x1="270.0" y1="46.0" x2="265.0" y2="38.0" stroke="#888" stroke-width="1"/>
+<line x1="280.0" y1="46.0" x2="275.0" y2="38.0" stroke="#888" stroke-width="1"/>
+<line x1="290.0" y1="46.0" x2="285.0" y2="38.0" stroke="#888" stroke-width="1"/>
+<line x1="300.0" y1="46.0" x2="295.0" y2="38.0" stroke="#888" stroke-width="1"/>
+<text x="316.0" y="45.0" fill="#222" font-size="14" text-anchor="start">miroir M<tspan dy="3.6" font-size="9.8">1</tspan><tspan dy="-3.6">&#8203;</tspan></text>
+<line x1="267.0" y1="204.0" x2="267.0" y2="290.0" stroke="#2e7d32" stroke-width="2"/>
+<line x1="273.0" y1="204.0" x2="273.0" y2="290.0" stroke="#1f5fbf" stroke-width="2"/>
+<polygon points="270.0,275.0 274.2,265.0 265.8,265.0" fill="#222"/>
+<rect x="256.0" y="290.0" width="28.0" height="45.0" rx="3" fill="#eee" fill-opacity="1" stroke="#222" stroke-width="1.5"/>
+<text x="294.0" y="318.0" fill="#222" font-size="14" text-anchor="start">télescope : franges d’interférence</text>
+<text x="375.0" y="186.0" fill="#1f5fbf" font-size="14" text-anchor="middle">bras 2, longueur L</text>
+<text x="286.0" y="120.0" fill="#2e7d32" font-size="14" text-anchor="start">bras 1, longueur L</text>
+<line x1="620.0" y1="150.0" x2="539.0" y2="150.0" stroke="#c62828" stroke-width="1.8"/>
+<polygon points="530.0,150.0 540.0,154.2 540.0,145.8" fill="#c62828"/>
+<line x1="620.0" y1="168.0" x2="539.0" y2="168.0" stroke="#c62828" stroke-width="1.8"/>
+<polygon points="530.0,168.0 540.0,172.2 540.0,163.8" fill="#c62828"/>
+<line x1="620.0" y1="186.0" x2="539.0" y2="186.0" stroke="#c62828" stroke-width="1.8"/>
+<polygon points="530.0,186.0 540.0,190.2 540.0,181.8" fill="#c62828"/>
+<text x="575.0" y="135.0" fill="#c62828" font-size="14" text-anchor="middle">vent d’éther supposé, v</text>
+<text x="660.0" y="235.0" fill="#222" font-size="13" text-anchor="middle">Attendu : trajets de durées différentes,</text>
+<text x="660.0" y="253.0" fill="#222" font-size="13" text-anchor="middle">donc franges déplacées en</text>
+<text x="660.0" y="271.0" fill="#222" font-size="13" text-anchor="middle">tournant l’appareil de 90°</text>
+<text x="400.0" y="370.0" fill="#c62828" font-size="15" text-anchor="middle" font-weight="bold">Observé : aucun déplacement. La lumière va à c dans les deux bras.</text></svg>

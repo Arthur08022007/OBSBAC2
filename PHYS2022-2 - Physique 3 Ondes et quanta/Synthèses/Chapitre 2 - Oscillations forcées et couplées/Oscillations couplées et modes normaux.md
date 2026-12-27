@@ -6,6 +6,8 @@ C'est la charnière du cours : on passe d'un oscillateur à deux, puis à $N$, p
 
 ## Deux pendules couplés
 
+![[phys3-pendules-couples.svg|760]]
+
 Deux pendules identiques (masse $m$, longueur $l$) reliés par un ressort $k$ :
 
 $$m\ddot x=-\frac{mg}{l}x-k(x-y),\qquad m\ddot y=-\frac{mg}{l}y+k(x-y)$$
