@@ -2,10 +2,10 @@
 
 Retour à [[MATH0006-3 - Introduction to numerical analysis]] · voir aussi : [[Questions d'examen - Analyse numérique]]
 
-Transcription du formulaire de l'examen de **janvier 2019** ([[2019 - Janv - Enoncé.pdf#page=5|page 5 de l'énoncé]]). La page originale est en bas de cette note.
+Transcription du formulaire de l'examen de **janvier 2019**. La page originale est en bas de cette note.
 
 > [!warning] Ce n'est pas le formulaire le plus récent
-> Celui de [[2026 - Janv - Solution_Jean Putters.pdf#page=8|janvier 2026]] ne donne plus les équations normales, les erreurs d'interpolation et d'intégration, ni le simplexe. Il ajoute la sécante, $A-\lambda_1v_1v_1^T$, Euler, Runge-Kutta 2, Adams et une base de polynômes orthogonaux.
+> Celui de [[2026 - Janv - Enoncé.pdf#page=2|janvier 2026]] ne donne plus les équations normales, les erreurs d'interpolation et d'intégration, ni le simplexe. Il ajoute la sécante, $A-\lambda_1v_1v_1^T$, Euler, Runge-Kutta 2, Adams et une base de polynômes orthogonaux.
 
 ## Interpolation et régression
 
@@ -76,7 +76,7 @@ $$\frac{f(x+h)-2f(x)+f(x-h)}{h^2}$$
 $$G_{i,j}=\frac{G_{i,j-1}-q^j\,G_{i-1,j-1}}{1-q^j}$$
 
 > [!warning] Ma remarque, absente du formulaire
-> Cette version en $q^j$ suppose que **toutes** les puissances de $h$ sont dans l'erreur. Pour une formule centrée ou les trapèzes (puissances paires), il faut remplacer $q^j$ par $q^{2j}$. Les formulaires de 2025 et 2026 écrivent directement $q^{kj}$. → [[Dérivation numérique et Richardson#Extrapolation de Richardson|explication]]
+> Cette version en $q^j$ suppose que **toutes** les puissances de $h$ sont dans l'erreur. Pour une formule centrée ou les trapèzes (puissances paires), il faut remplacer $q^j$ par $q^{2j}$. Les formulaires de 2025 et 2026 écrivent directement $q^{kj}$. → [[5.1 - Dérivation numérique et Richardson#Extrapolation de Richardson|explication]]
 
 ## Intégration
 

@@ -10,43 +10,43 @@ Un ordinateur ne sait faire que des additions et des multiplications, avec un no
 
 **Chapitre 1 - Systèmes linéaires**
 
-1. [[Méthodes directes et factorisation LU]] : Gauss, LU, pivotage ⭐
-2. [[Conditionnement et erreurs]] : normes, $\kappa(A)$, arrondis ⭐
-3. [[Méthodes itératives]] : Jacobi, Gauss-Seidel, convergence ⭐
+1. [[1.1 - Méthodes directes et factorisation LU|Méthodes directes et factorisation LU]] : Gauss, LU, pivotage ⭐
+2. [[1.2 - Conditionnement et erreurs|Conditionnement et erreurs]] : normes, $\kappa(A)$, arrondis ⭐
+3. [[1.3 - Méthodes itératives|Méthodes itératives]] : Jacobi, Gauss-Seidel, convergence ⭐
 
 **Chapitre 2 - Valeurs propres**
 
-4. [[Valeurs propres et méthode de la puissance]] : puissance, inverse, déflation, QR ⭐
+4. [[2.1 - Valeurs propres et méthode de la puissance|Valeurs propres et méthode de la puissance]] : puissance, inverse, déflation, QR ⭐
 
 **Chapitre 3 - Régression**
 
-5. [[Interpolation et régression]] : moindres carrés, polynômes orthogonaux, choix du degré ⭐
+5. [[3.1 - Interpolation et régression|Interpolation et régression]] : moindres carrés, polynômes orthogonaux, choix du degré ⭐
 
 **Chapitre 4 - Équations non linéaires**
 
-6. [[Équations non linéaires]] : bissection, point fixe, sécante, Newton
-7. [[Systèmes non linéaires]] : point fixe, Newton, optimisation, descente du gradient ⭐
+6. [[4.1 - Équations non linéaires|Équations non linéaires]] : bissection, point fixe, sécante, Newton (sert de base au suivant)
+7. [[4.2 - Systèmes non linéaires|Systèmes non linéaires]] : point fixe, Newton, optimisation, descente du gradient ⭐
 
 **Chapitre 5 - Dérivation numérique**
 
-8. [[Dérivation numérique et Richardson]] : construire une formule, ordre, extrapolation ⭐
+8. [[5.1 - Dérivation numérique et Richardson|Dérivation numérique et Richardson]] : construire une formule, ordre, extrapolation ⭐
 
 **Chapitre 6 - Intégration numérique**
 
-9. [[Intégration numérique]] : trapèzes, Simpson, Romberg, Gauss-Legendre ⭐
+9. [[6.1 - Intégration numérique|Intégration numérique]] : trapèzes, Simpson, Romberg, Gauss-Legendre ⭐
 
 **Chapitre 7 - Équations différentielles**
 
-10. [[Équations différentielles]] : stabilité, Euler, Taylor, Runge-Kutta ⭐
-11. [[Méthodes multipas, systèmes et raideur]] : pas adaptatif, Adams, systèmes, problèmes raides ⭐
+10. [[7.1 - Équations différentielles|Équations différentielles]] : stabilité, Euler, Taylor, Runge-Kutta ⭐
+11. [[7.2 - Méthodes multipas, systèmes et raideur|Méthodes multipas, systèmes et raideur]] : pas adaptatif, Adams, systèmes, problèmes raides ⭐
 
-⭐ = tombé en janvier 2025 ou en janvier 2026.
+⭐ = tombé en 2025 ou en 2026, janvier ou août.
 
-**Pour réviser** : [[Questions d'examen - Analyse numérique]], avec les réponses de 12 examens et ce que le formulaire ne donne pas.
+**Pour réviser** : [[Questions d'examen - Analyse numérique]], avec les énoncés et solutions officielles de 2021 à 2026, et ce que le formulaire ne donne pas.
 
 ## Formulaire
 
-[[Formulaire - Analyse numérique]] : le formulaire de l'examen de janvier 2019, retranscrit, avec la page originale. Le plus récent est celui de [[2026 - Janv - Solution_Jean Putters.pdf#page=8|janvier 2026]].
+[[Formulaire - Analyse numérique]] : le formulaire de l'examen de janvier 2019, retranscrit, avec la page originale. Le plus récent est celui de [[2026 - Janv - Enoncé.pdf#page=2|janvier 2026]].
 
 > [!note] Ce qui a changé avec les nouveaux slides
 > L'**optimisation linéaire (simplexe) a disparu**. Les **équations différentielles** ont maintenant leurs slides, et la méthode **QR**, l'**optimisation par Newton** et la **descente du gradient** sont apparues. Les TP disponibles datent encore de 2016-2017 : saute les TP4 et TP5 (simplexe).
