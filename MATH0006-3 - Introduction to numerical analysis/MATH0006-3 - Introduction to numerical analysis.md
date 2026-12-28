@@ -8,39 +8,37 @@ Prof. Q. Louveaux · 5 crédits · examen écrit de 4 questions, formulaire four
 
 Un ordinateur ne sait faire que des additions et des multiplications, avec un nombre fini de chiffres. Tout le cours consiste à **ramener un problème difficile à des problèmes linéaires**, puis à se demander deux choses : à quelle vitesse ça converge, et combien de chiffres sont fiables.
 
-**Chapitre 1 - Interpolation et régression**
+**Chapitre 1 - Systèmes linéaires**
 
-1. [[Interpolation et régression]] : Lagrange, moindres carrés, polynômes orthogonaux ⭐
+1. [[Méthodes directes et factorisation LU]] : Gauss, LU, pivotage ⭐
+2. [[Conditionnement et erreurs]] : normes, $\kappa(A)$, arrondis ⭐
+3. [[Méthodes itératives]] : Jacobi, Gauss-Seidel, convergence ⭐
 
-**Chapitre 2 - Systèmes linéaires**
+**Chapitre 2 - Valeurs propres**
 
-2. [[Méthodes directes et factorisation LU]] : Gauss, LU, pivotage ⭐
-3. [[Conditionnement et erreurs]] : normes, $\kappa(A)$, résidu ⭐
-4. [[Méthodes itératives]] : Jacobi, Gauss-Seidel, convergence ⭐
+4. [[Valeurs propres et méthode de la puissance]] : puissance, inverse, déflation, QR ⭐
 
-**Chapitre 3 - Valeurs propres**
+**Chapitre 3 - Régression**
 
-5. [[Valeurs propres et méthode de la puissance]] : puissance, inverse, déflation, QR ⭐
+5. [[Interpolation et régression]] : moindres carrés, polynômes orthogonaux, choix du degré ⭐
 
-**Chapitre 4 - Optimisation linéaire**
+**Chapitre 4 - Équations non linéaires**
 
-6. [[Optimisation linéaire et simplexe]] : forme standard, tableau, phase I (absent des examens 2025 et 2026)
+6. [[Équations non linéaires]] : bissection, point fixe, sécante, Newton
+7. [[Systèmes non linéaires]] : point fixe, Newton, optimisation, descente du gradient ⭐
 
-**Chapitre 5 - Systèmes non linéaires**
-
-7. [[Systèmes non linéaires]] : Newton, Broyden, point fixe ⭐
-
-**Chapitre 6 - Dérivation numérique**
+**Chapitre 5 - Dérivation numérique**
 
 8. [[Dérivation numérique et Richardson]] : construire une formule, ordre, extrapolation ⭐
 
-**Chapitre 7 - Intégration numérique**
+**Chapitre 6 - Intégration numérique**
 
 9. [[Intégration numérique]] : trapèzes, Simpson, Romberg, Gauss-Legendre ⭐
 
-**Chapitre 8 - Équations différentielles**
+**Chapitre 7 - Équations différentielles**
 
-10. [[Équations différentielles]] : Euler, Runge-Kutta, Adams, stabilité ⭐
+10. [[Équations différentielles]] : stabilité, Euler, Taylor, Runge-Kutta ⭐
+11. [[Méthodes multipas, systèmes et raideur]] : pas adaptatif, Adams, systèmes, problèmes raides ⭐
 
 ⭐ = tombé en janvier 2025 ou en janvier 2026.
 
@@ -48,10 +46,10 @@ Un ordinateur ne sait faire que des additions et des multiplications, avec un no
 
 ## Formulaire
 
-[[Formulaire - Analyse numérique]] : le formulaire de l'examen de janvier 2019, retranscrit, avec la page originale.
+[[Formulaire - Analyse numérique]] : le formulaire de l'examen de janvier 2019, retranscrit, avec la page originale. Le plus récent est celui de [[2026 - Janv - Solution_Jean Putters.pdf#page=8|janvier 2026]].
 
-> [!warning] Des slides de 2017
-> Les slides disponibles datent de 2012 à 2017, et le programme a bougé depuis : les équations différentielles et la méthode QR n'y figurent pas, et le simplexe semble avoir disparu. À comparer avec les slides de cette année.
+> [!note] Ce qui a changé avec les nouveaux slides
+> L'**optimisation linéaire (simplexe) a disparu**. Les **équations différentielles** ont maintenant leurs slides, et la méthode **QR**, l'**optimisation par Newton** et la **descente du gradient** sont apparues. Les TP disponibles datent encore de 2016-2017 : saute les TP4 et TP5 (simplexe).
 
 ## Les ordres de convergence
 
@@ -61,6 +59,7 @@ Un ordinateur ne sait faire que des additions et des multiplications, avec un no
 | --- | :-: |
 | bissection, point fixe, puissance, Jacobi, Gauss-Seidel | 1 |
 | sécante | 1,618 |
+| Müller | 1,84 |
 | Newton | 2 |
 
 **Méthodes à pas $h$**, erreur en $\mathcal O(h^k)$ :
@@ -69,6 +68,7 @@ Un ordinateur ne sait faire que des additions et des multiplications, avec un no
 | --- | :-: |
 | différence avant, Euler | 1 |
 | différence centrée, trapèzes composites, RK2, Adams d'ordre 2 | 2 |
+| Adams d'ordre 3 | 3 |
 | Simpson composite, RK4 | 4 |
 
 Ces deux « ordres » sont des notions différentes : ne les mélange pas.
@@ -88,37 +88,39 @@ Sur une matrice creuse, un produit matrice-vecteur ne coûte que le nombre d'él
 
 | Idée | Où elle revient |
 | --- | --- |
-| factoriser LU une fois, réutiliser souvent | systèmes, puissance inverse, simplexe, Newton |
-| Lagrange pour fabriquer une formule | dérivation, intégration |
-| Taylor pour trouver l'ordre | Newton, dérivation, Euler |
+| factoriser LU une fois, réutiliser souvent | systèmes, puissance inverse, Newton |
+| Lagrange pour fabriquer une formule | dérivation, intégration, Adams |
+| Taylor pour trouver l'ordre | Newton, dérivation, Euler, Runge-Kutta |
 | Richardson | dérivées, trapèzes (Romberg) |
 | $\lvert\lambda\rvert<1$ ou $\lvert g'\rvert<1$ | Jacobi, Gauss-Seidel, point fixe, stabilité d'Euler |
 | linéariser | logarithmes en régression, jacobienne en non linéaire |
+| Newton à l'intérieur d'une autre méthode | optimisation, Euler implicite |
+| les valeurs propres | convergence des itératives, stabilité des systèmes différentiels, minimum d'une fonction |
 
 ## Notations à surveiller
 
 Les notes suivent la **notation des slides**. Ce qui peut prêter à confusion :
 
-- $\bar x$ : la solution **exacte** dans les slides ; mais dans le formulaire des équations différentielles, $\bar x_i$ est la valeur **approchée**.
+- $\bar x$ : la solution **exacte** dans les chapitres 1 et 4 ; mais pour les équations différentielles, $\bar x_i$ est la valeur **approchée**.
 - $p_i$ : polynômes orthogonaux ; $q_k$ : polynôme de régression de degré $k$. Le formulaire note les polynômes orthogonaux $q_i$.
-- Itérations : $x^{(k)}$ pour les systèmes linéaires et quasi-Newton, $\underline x_k$ pour Newton et le point fixe. Départ au numéro **1**, sauf pour la puissance ($w^{(0)}$).
-- Newton : les slides résolvent avec $+F$ puis soustraient $\underline\Delta_k$.
-- $J(\underline x)$ : jacobienne de $G$ (point fixe) ; celle de $F$ s'écrit $\frac{\partial F(\underline x)}{\partial\underline x}$.
-- $B$ : ensemble des indices de base **ou** matrice de base $A_B$.
-- $k$ : numéro d'itération **ou** ordre de la méthode dans Richardson ; $q$ : rapport des pas **ou** polynôme dans Gauss-Legendre ; $Q$ : matrice d'itération **ou** matrice orthogonale de QR.
-- $h$ : distance entre deux points voisins dans les formules composites.
+- Itérations : départ au numéro **1**, sauf pour la puissance ($w^{(0)}$), QR ($A_0$) et les équations différentielles ($\bar x_0$).
+- Newton : les slides résolvent avec $+F$, puis soustraient $\underline\Delta_k$.
+- $J$ : jacobienne de $G$ (point fixe) ou de $f$ (équations différentielles) ; celle de $F$ s'écrit $\frac{\partial F(\underline x)}{\partial\underline x}$.
+- $F$ : un vecteur dans les systèmes, mais un **nombre** en optimisation.
+- $Q$ : matrice d'itération (Jacobi, Gauss-Seidel) **ou** matrice orthogonale de QR ; $q$ : rapport des pas **ou** polynôme dans Gauss-Legendre.
+- $L$ : triangle strict de $A=L+D+U$, facteur de $A=LU$, **ou** constante de Lipschitz.
+- $K_i$ de Runge-Kutta 4 : $h$ est déjà dedans.
 
 ## Supports
 
 | Chapitre | Slides | TP : énoncé | TP : corrigé |
 | --- | --- | --- | --- |
-| 1 | [[2017 - 1.Introduction.pdf#page=1\|ouvrir]] | [[2017 - TP1 - Enoncé.pdf#page=1\|TP1]] | |
-| 2 | [[2017 - 2.Linear system.pdf#page=1\|ouvrir]] | [[2017 - TP2 - Enoncé.pdf#page=1\|TP2]], [[2017 - TP3 - Enoncé.pdf#page=1\|TP3]] | [[2016 - TP2 - Solution.pdf#page=1\|TP2]], [[2016 - TP3 - Solution.pdf#page=1\|TP3]] |
-| 3 | [[2017 - 3.Eigenvalue.pdf#page=1\|ouvrir]] | [[2017 - TP3 - Enoncé.pdf#page=1\|TP3]] | [[2016 - TP3 - Solution.pdf#page=1\|TP3]] |
-| 4 | [[2017 - 4.Linear optimization.pdf#page=1\|ouvrir]] | [[2017 - TP4 - Enoncé.pdf#page=1\|TP4]], [[2017 - TP5 - Enoncé.pdf#page=1\|TP5]] | [[2016 - TP4 - Solution.pdf#page=1\|TP4]], [[2016 - TP5 - Solution.pdf#page=1\|TP5]] |
-| 5 | [[2017 - 5.Non linear system.pdf#page=1\|ouvrir]] | [[2017 - TP6 - Enoncé.pdf#page=1\|TP6]] | [[2016 - TP6 - Solution.pdf#page=1\|TP6]] |
-| 6 | [[2017 - 6.Derivative.pdf#page=1\|ouvrir]] | [[2017 - TP7 - Enoncé.pdf#page=1\|TP7]] | [[2016 - TP7 - Solution.pdf#page=1\|TP7]] |
-| 7 | [[2017 - 7.Integration.pdf#page=1\|ouvrir]] | [[2017 - TP8 - Enoncé.pdf#page=1\|TP8]] | [[2016 - TP8 - Solution.pdf#page=1\|TP8]] |
-| 8 | | | |
+| 1 | [[1.linear_2025.pdf#page=1\|2025]] | [[2017 - TP2 - Enoncé.pdf#page=1\|TP2]], [[2017 - TP3 - Enoncé.pdf#page=1\|TP3]] | [[2016 - TP2 - Solution.pdf#page=1\|TP2]], [[2016 - TP3 - Solution.pdf#page=1\|TP3]] |
+| 2 | [[2.eigenvalues_2022.pdf#page=1\|2022]] | [[2017 - TP3 - Enoncé.pdf#page=1\|TP3]] | [[2016 - TP3 - Solution.pdf#page=1\|TP3]] |
+| 3 | [[3.Regression_2025.pdf#page=1\|2025]] | [[2017 - TP1 - Enoncé.pdf#page=1\|TP1]] | |
+| 4 | [[4.NonLinearEq_2026.pdf#page=1\|2026]] | [[2017 - TP6 - Enoncé.pdf#page=1\|TP6]] | [[2016 - TP6 - Solution.pdf#page=1\|TP6]] |
+| 5 | [[5.derivatives_2023.pdf#page=1\|2023]] | [[2017 - TP7 - Enoncé.pdf#page=1\|TP7]] | [[2016 - TP7 - Solution.pdf#page=1\|TP7]] |
+| 6 | [[6.integration_2018.pdf#page=1\|2018]] | [[2017 - TP8 - Enoncé.pdf#page=1\|TP8]] | [[2016 - TP8 - Solution.pdf#page=1\|TP8]] |
+| 7 | [[7.ode.pdf#page=1\|ouvrir]] | | |
 
-Synthèses d'autres étudiants : [[2022 - Synthèse-1.pdf#page=1|2022]] · [[2025 - Synthèse_méthodes.pdf#page=1|2025, coûts des méthodes]]
+Synthèses d'autres étudiants : [[MATH0006-3 - Introduction to numerical analysis/support de cours/Synthèses pdf/2022 - Synthèse-1.pdf#page=1|2022]] · [[2025 - Synthèse_méthodes.pdf#page=1|2025, coûts des méthodes]]

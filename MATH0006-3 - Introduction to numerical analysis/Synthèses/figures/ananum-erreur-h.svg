@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Helvetica, Arial, sans-serif"><title>Erreur totale en fonction du pas</title><rect width="760" height="360" rx="8" fill="#fff"/>
-<line x1="75.0" y1="300.0" x2="715.0" y2="300.0" stroke="#222" stroke-width="1.6"/>
-<line x1="75.0" y1="300.0" x2="75.0" y2="25.0" stroke="#222" stroke-width="1.6"/>
-<text x="117.7" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">-14</tspan></text>
-<text x="203.0" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">-12</tspan></text>
-<text x="288.3" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">-10</tspan></text>
-<text x="373.7" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">-8</tspan></text>
-<text x="459.0" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">-6</tspan></text>
-<text x="544.3" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">-4</tspan></text>
-<text x="629.7" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">-2</tspan></text>
-<text x="715.0" y="320.0" fill="#222" font-size="13" text-anchor="middle">10<tspan dy="-6" font-size="10">0</tspan></text>
-<text x="67.0" y="286.0" fill="#222" font-size="13" text-anchor="end">10<tspan dy="-6" font-size="10">-12</tspan></text>
-<line x1="75.0" y1="281.0" x2="715.0" y2="281.0" stroke="#eee" stroke-width="1"/>
-<text x="67.0" y="229.1" fill="#222" font-size="13" text-anchor="end">10<tspan dy="-6" font-size="10">-9</tspan></text>
-<line x1="75.0" y1="224.1" x2="715.0" y2="224.1" stroke="#eee" stroke-width="1"/>
-<text x="67.0" y="172.2" fill="#222" font-size="13" text-anchor="end">10<tspan dy="-6" font-size="10">-6</tspan></text>
-<line x1="75.0" y1="167.2" x2="715.0" y2="167.2" stroke="#eee" stroke-width="1"/>
-<text x="67.0" y="115.3" fill="#222" font-size="13" text-anchor="end">10<tspan dy="-6" font-size="10">-3</tspan></text>
-<line x1="75.0" y1="110.3" x2="715.0" y2="110.3" stroke="#eee" stroke-width="1"/>
-<text x="67.0" y="58.4" fill="#222" font-size="13" text-anchor="end">10<tspan dy="-6" font-size="10">0</tspan></text>
-<line x1="75.0" y1="53.4" x2="715.0" y2="53.4" stroke="#eee" stroke-width="1"/>
-<path d="M697.9,42.0 L687.3,47.8 L676.6,53.2 L665.9,58.3 L655.3,63.3 L644.6,68.1 L633.9,72.9 L623.3,77.7 L612.6,82.5 L601.9,87.2 L591.3,92.0 L580.6,96.7 L569.9,101.5 L559.3,106.2 L548.6,110.9 L537.9,115.7 L527.3,120.4 L516.6,125.2 L505.9,129.9 L495.3,134.7 L484.6,139.4 L473.9,144.1 L463.3,148.9 L452.6,153.6 L441.9,158.4 L431.3,163.1 L420.6,167.8 L409.9,172.6 L399.3,177.2 L388.6,181.7 L377.9,187.6 L367.3,188.2 L356.6,184.3 L345.9,181.0 L335.3,177.6 L324.6,173.5 L313.9,167.2 L303.3,161.5 L292.6,156.0 L281.9,152.9 L271.3,147.9 L260.6,142.6 L249.9,137.3 L239.3,131.6 L228.6,127.0 L217.9,126.0 L207.3,117.3 L196.6,113.4 L185.9,108.9 L175.3,103.3 L164.6,100.8 L153.9,95.3 L143.3,92.4 L132.6,87.3 L121.9,82.1 L111.3,79.4 L100.6,71.1 L89.9,65.6" fill="none" fill-opacity="1" stroke="#d9730d" stroke-width="2.4"/>
-<path d="M697.9,53.8 L687.3,63.3 L676.6,72.8 L665.9,82.2 L655.3,91.7 L644.6,101.2 L633.9,110.7 L623.3,120.2 L612.6,129.7 L601.9,139.1 L591.3,148.6 L580.6,158.1 L569.9,167.6 L559.3,177.1 L548.6,186.5 L537.9,196.0 L527.3,205.5 L516.6,215.0 L505.9,224.5 L495.3,233.3 L484.6,241.5 L473.9,241.9 L463.3,236.4 L452.6,232.9 L441.9,225.9 L431.3,222.9 L420.6,219.3 L409.9,213.8 L399.3,210.1 L388.6,205.1 L377.9,201.0 L367.3,196.2 L356.6,190.3 L345.9,187.8 L335.3,182.1 L324.6,176.8 L313.9,171.4 L303.3,168.2 L292.6,162.3 L281.9,160.2 L271.3,154.2 L260.6,148.9 L249.9,143.9 L239.3,137.5 L228.6,132.8 L217.9,129.3 L207.3,123.0 L196.6,119.4 L185.9,114.7 L175.3,109.4 L164.6,106.8 L153.9,102.0 L143.3,97.5 L132.6,92.7 L121.9,87.2 L111.3,81.5 L100.6,78.4 L89.9,71.6" fill="none" fill-opacity="1" stroke="#2383e2" stroke-width="2.4"/>
-<text x="582.7" y="80.0" fill="#d9730d" font-size="14" text-anchor="end">avant : pente 1</text>
-<text x="642.5" y="197.6" fill="#2383e2" font-size="14" text-anchor="start">centrée : pente 2</text>
-<text x="211.5" y="74.3" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">arrondi dominant (∝ 1/h)</text>
-<text x="604.1" y="42.1" fill="#222" font-size="14" text-anchor="middle" font-weight="bold">troncature dominante</text>
-<text x="395.0" y="342.0" fill="#222" font-size="14" text-anchor="middle">pas h</text>
-<text x="83.0" y="34.7" fill="#222" font-size="13" text-anchor="start">erreur sur f′(1), f = x⁴</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Helvetica, Arial, sans-serif"><title>Erreur totale en fonction du pas</title><rect width="800" height="340" rx="8" fill="#fff"/>
+<clipPath id="c8"><rect x="80" y="30" width="520" height="260"/></clipPath>
+<path d="M80,290.0 H600 M80.0,290 V30" stroke="#222" stroke-width="1.4" fill="none"/>
+<path d="M154.3,287.0 v6" stroke="#222"/>
+<text x="154.3" y="307.0" fill="#222" font-size="12" text-anchor="middle">10⁻¹²</text>
+<path d="M265.7,287.0 v6" stroke="#222"/>
+<text x="265.7" y="307.0" fill="#222" font-size="12" text-anchor="middle">10⁻⁹</text>
+<path d="M377.1,287.0 v6" stroke="#222"/>
+<text x="377.1" y="307.0" fill="#222" font-size="12" text-anchor="middle">10⁻⁶</text>
+<path d="M488.6,287.0 v6" stroke="#222"/>
+<text x="488.6" y="307.0" fill="#222" font-size="12" text-anchor="middle">10⁻³</text>
+<path d="M600.0,287.0 v6" stroke="#222"/>
+<text x="600.0" y="307.0" fill="#222" font-size="12" text-anchor="middle">10⁰</text>
+<path d="M77.0,271.4 h6" stroke="#222"/>
+<text x="73.0" y="275.4" fill="#222" font-size="12" text-anchor="end">10⁻¹²</text>
+<path d="M77.0,197.1 h6" stroke="#222"/>
+<text x="73.0" y="201.1" fill="#222" font-size="12" text-anchor="end">10⁻⁸</text>
+<path d="M77.0,122.9 h6" stroke="#222"/>
+<text x="73.0" y="126.9" fill="#222" font-size="12" text-anchor="end">10⁻⁴</text>
+<path d="M77.0,48.6 h6" stroke="#222"/>
+<text x="73.0" y="52.6" fill="#222" font-size="12" text-anchor="end">10⁰</text>
+<text x="600.0" y="322.0" fill="#222" font-size="13" text-anchor="end">pas h</text>
+<text x="86.0" y="32.0" fill="#222" font-size="13" text-anchor="start">erreur sur f′(1), f(x) = x⁴</text>
+<polyline clip-path="url(#c8)" points="586.1,38.9 581.4,41.8 576.8,44.5 572.1,47.1 567.5,49.7 562.9,52.2 558.2,54.6 553.6,57.0 548.9,59.4 544.3,61.8 539.6,64.2 535.0,66.5 530.4,68.9 525.7,71.2 521.1,73.5 516.4,75.9 511.8,78.2 507.1,80.5 502.5,82.9 497.9,85.2 493.2,87.5 488.6,89.8 483.9,92.2 479.3,94.5 474.6,96.8 470.0,99.1 465.4,101.4 460.7,103.8 456.1,106.1 451.4,108.4 446.8,110.7 442.1,113.0 437.5,115.4 432.9,117.7 428.2,120.0 423.6,122.3 418.9,124.7 414.3,127.0 409.6,129.3 405.0,131.6 400.4,133.9 395.7,136.3 391.1,138.6 386.4,140.9 381.8,143.2 377.1,145.5 372.5,147.9 367.9,150.2 363.2,152.5 358.6,154.8 353.9,157.1 349.3,159.5 344.6,161.8 340.0,164.1 335.4,166.5 330.7,168.9 326.1,170.8 321.4,173.3 316.8,176.7 312.1,177.2 307.5,181.8 302.9,185.5 298.2,180.3 293.6,181.8 288.9,187.5 284.3,176.0 279.6,178.7 275.0,171.4 270.4,171.2 265.7,168.9 261.1,168.9 256.4,170.0 251.8,166.4 247.1,162.9 242.5,161.3 237.9,162.3 233.2,153.5 228.6,168.9 223.9,149.1 219.3,170.0 214.6,147.6 210.0,142.2 205.4,144.7 200.7,135.5 196.1,132.3 191.4,168.9 186.8,133.2 182.1,126.6 177.5,122.8 172.9,122.6 168.2,122.4 163.6,118.6 158.9,116.0 154.3,112.6 149.6,115.0 145.0,107.2 140.4,113.5 135.7,110.6 131.1,122.4 126.4,107.5 121.8,95.7 117.1,94.9 112.5,94.7 107.9,93.0 103.2,99.6" fill="none" fill-opacity="1" stroke="#c8321e" stroke-width="1.8"/>
+<polyline clip-path="url(#c8)" points="586.1,51.3 581.4,56.0 576.8,60.6 572.1,65.2 567.5,69.9 562.9,74.5 558.2,79.2 553.6,83.8 548.9,88.5 544.3,93.1 539.6,97.7 535.0,102.4 530.4,107.0 525.7,111.7 521.1,116.3 516.4,121.0 511.8,125.6 507.1,130.2 502.5,134.9 497.9,139.5 493.2,144.2 488.6,148.8 483.9,153.5 479.3,158.1 474.6,162.7 470.0,167.4 465.4,172.0 460.7,176.7 456.1,181.3 451.4,186.0 446.8,190.6 442.1,195.3 437.5,199.9 432.9,204.5 428.2,209.2 423.6,213.8 418.9,218.3 414.3,223.0 409.6,228.3 405.0,230.7 400.4,237.2 395.7,238.5 391.1,241.3 386.4,239.9 381.8,251.1 377.1,239.6 372.5,242.8 367.9,226.4 363.2,234.6 358.6,220.5 353.9,224.0 349.3,221.6 344.6,214.0 340.0,233.2 335.4,210.0 330.7,214.8 326.1,205.0 321.4,209.2 316.8,203.5 312.1,198.1 307.5,193.0 302.9,205.7 298.2,188.5 293.6,189.0 288.9,184.8 284.3,179.8 279.6,203.1 275.0,177.2 270.4,180.0 265.7,177.9 261.1,186.5 256.4,170.0 251.8,166.4 247.1,162.9 242.5,161.3 237.9,162.3 233.2,164.4 228.6,168.9 223.9,160.6 219.3,170.0 214.6,147.6 210.0,154.0 205.4,144.7 200.7,143.0 196.1,138.5 191.4,168.9 186.8,133.2 182.1,134.6 177.5,128.8 172.9,131.8 168.2,139.9 163.6,129.2 158.9,125.9 154.3,120.5 149.6,115.0 145.0,114.0 140.4,113.5 135.7,110.6 131.1,122.4 126.4,107.5 121.8,102.6 117.1,104.5 112.5,113.3 107.9,123.3 103.2,99.6" fill="none" fill-opacity="1" stroke="#1f5fbf" stroke-width="1.8"/>
+<text x="615.0" y="100.0" fill="#c8321e" font-size="13" text-anchor="start">avant : pente 1</text>
+<text x="615.0" y="125.0" fill="#1f5fbf" font-size="13" text-anchor="start">centrée : pente 2</text>
+<text x="615.0" y="170.0" fill="#555" font-size="13" text-anchor="start">à droite : troncature</text>
+<text x="615.0" y="192.0" fill="#555" font-size="13" text-anchor="start">à gauche : arrondi, en 1/h</text>
 </svg>
