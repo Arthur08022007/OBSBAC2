@@ -2,6 +2,9 @@
 
 Synthèse du cours du Pr J.-P. Jaspart (TP : cahier de 15 séances). Une note par notion dans le dossier `Synthèses/`, dans l'ordre du [[Cahier de TP - 15 seances.pdf|cahier de TP]]. Les méthodes et les pièges viennent des corrigés des TP. Les synthèses d'anciens étudiants ([[2019 - Synthèse.pdf|2019]], [[MECA0001-2 - Mécanique des matériaux/support de cours/synthèses/2021 - Synthèse.pdf|2021]]) et le [[2016 - Formulaire.pdf|formulaire 2016]] complètent. Retour au [[Cours du Q1]].
 
+> [!tip] Pour résoudre un exercice
+> [[Procédure de résolution - Mécanique des matériaux]] : un graphe maître et une fiche par type de question d'examen (dossier `Méthodes de résolution/`).
+
 ## Le fil du cours
 
 **Statique** → **efforts internes** (MNT) → **contraintes** dans la section → **résistance** ($\sigma_c \le R_e$) → **déplacements** → **stabilité**.
