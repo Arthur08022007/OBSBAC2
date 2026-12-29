@@ -4,7 +4,7 @@
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
-  "showOrphans": true,
+  "showOrphans": false,
   "collapse-color-groups": false,
   "colorGroups": [
     {
@@ -41,18 +41,32 @@
         "a": 1,
         "rgb": 16449791
       }
+    },
+    {
+      "query": "path:\"MATH0006-3 - Introduction to numerical analysis\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 5419488
+      }
+    },
+    {
+      "query": "path:\"PHYS2022-2 - Physique 3 Ondes et quanta\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6360922
+      }
     }
   ],
   "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 0.887336416412477,
-  "lineSizeMultiplier": 1.21663878775952,
+  "lineSizeMultiplier": 1.19417938004081,
   "collapse-forces": false,
   "centerStrength": 0.533011905933287,
   "repelStrength": 9.89478027645967,
   "linkStrength": 1,
   "linkDistance": 30,
-  "scale": 0.2389378139729489,
+  "scale": 0.3003387451171875,
   "close": true
 }

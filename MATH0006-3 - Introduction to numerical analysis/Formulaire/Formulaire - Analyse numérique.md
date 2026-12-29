@@ -1,6 +1,6 @@
 # Formulaire - Analyse numérique
 
-Retour à [[MATH0006-3 - Introduction to numerical analysis]] · voir aussi : [[Questions d'examen - Analyse numérique]]
+Retour à [[MATH0006-3 - Introduction to numerical analysis]] · voir aussi : [[À connaître par cœur - Analyse numérique]], [[Questions d'examen - Analyse numérique]]
 
 Transcription du formulaire de l'examen de **janvier 2019**. La page originale est en bas de cette note.
 

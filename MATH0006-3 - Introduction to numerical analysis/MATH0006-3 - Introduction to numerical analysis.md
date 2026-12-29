@@ -44,9 +44,13 @@ Un ordinateur ne sait faire que des additions et des multiplications, avec un no
 
 **Pour réviser** : [[Questions d'examen - Analyse numérique]], avec les énoncés et solutions officielles de 2021 à 2026, et ce que le formulaire ne donne pas.
 
+**Pour résoudre un exercice** : [[Procédure de résolution - Analyse numérique]], un graphe qui mène de l'énoncé à la bonne méthode, puis une fiche par type d'exercice.
+
 ## Formulaire
 
 [[Formulaire - Analyse numérique]] : le formulaire de l'examen de janvier 2019, retranscrit, avec la page originale. Le plus récent est celui de [[2026 - Janv - Enoncé.pdf#page=2|janvier 2026]].
+
+[[À connaître par cœur - Analyse numérique]] : toutes les formules importantes que le formulaire d'examen **ne donne pas**, chapitre par chapitre.
 
 > [!note] Ce qui a changé avec les nouveaux slides
 > L'**optimisation linéaire (simplexe) a disparu**. Les **équations différentielles** ont maintenant leurs slides, et la méthode **QR**, l'**optimisation par Newton** et la **descente du gradient** sont apparues. Les TP disponibles datent encore de 2016-2017 : saute les TP4 et TP5 (simplexe).
